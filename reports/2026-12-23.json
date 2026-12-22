@@ -1,0 +1,35 @@
+{
+  "summary": "오늘 한 편은 Clio Awards 2026 Film Craft 애니메이션·VFX 금상 수상작 〈BMW | Heart of Joy | Meet Okto the Octopus〉입니다. Motion Design Awards 공식 목록은 12월 20일 수상작이 최신으로 확인돼 기존 소개작 대신 연간 수상작을 골랐습니다. 한국에서는 오늘부터 상영되는 스톱모션, 중국에서는 12월 21일 공개된 AI 코미디를 함께 봅니다.",
+  "works": [
+    {
+      "title": "BMW | Heart of Joy | Meet Okto the Octopus",
+      "type": "Clio Awards 2026 Film Craft 금상 2개 부문",
+      "info": "영국 제작사 Untold Studios · 독일 BMW 캠페인 · CGI 광고 · 2025 공개 / 2026 Animation·Visual Effects Gold",
+      "about": "차를 직접 보여주는 대신 바닷속에서 춤추는 문어의 움직임으로 제어 장치의 정밀도와 유연함을 은유한 광고입니다. 공동 제작사 Parasol Island는 실제 남아프리카 수중 촬영과 CG를 결합했다고 설명합니다. 복잡한 기술 기능을 하나의 생물 움직임으로 바꿔 설명하는 방식에 주목해 보세요.",
+      "link": "https://untoldstudios.tv/projects/bmw-2/",
+      "label": "제작사 공식 본편·메이킹",
+      "extra": "https://www.stashmedia.tv/untold-studios-wins-two-ves-awards-for-bmw-heart-of-joy/",
+      "check": "Clio 공식 Animation Gold (209014)·VFX Gold (209062) 기록 확인 · Chrome 제작사 본편 영상 재생 및 진행 값 0→8→16 확인 · 전체 시청·한국 내 재생 및 총 길이 미확인"
+    },
+    {
+      "title": "〈짱뚱이네 똥황토〉 / OH! Jjang Ddoong!",
+      "type": "2026.12.23~27 회원 무료 상영 · 2024 수상작",
+      "info": "한국 · 박재범 감독 · 2024 스톱모션 애니메이션 · 작품 정보 25분 33초 · 인디그라운드 연말 기획전 Re:Play",
+      "about": "제작 노트에서 감독은 점토 원형을 디지털 모델로 옮겼을 때 두께와 눈 위치의 작은 차이가 각도에 따라 캐릭터의 인상을 크게 바꾸었다고 설명합니다. 정면만 예쁘게 만드는 것보다 3/4 측면에서도 같은 캐릭터처럼 보이는지 확인하는 방식이 특히 유용합니다.",
+      "link": "https://www.indieground.kr/indie/movieLibraryView.do?req=324&seq=5972&type=O",
+      "label": "인디그라운드 공식 작품·본편 상영 페이지",
+      "extra": "https://www.seoulanimators.com/single-post/pd-note_oh-jjangddung",
+      "check": "공식 상영 공지 및 작품 정보 확인 · Chrome 본편 버튼(표시 26:18) 클릭 시 로그인 요구 · 별도 28초 예고편과 구분 · 본편 재생 미확인"
+    },
+    {
+      "title": "〈圣诞老人这趟东北没白来〉 (산타의 중국 동북 여행)",
+      "type": "新片场 편집진 선정 · 수상작 아님",
+      "info": "중국 베이징 · 贰毛 · AI 코미디 애니메이션 · 6분 05초(편집 선정 목록) · 2026.12.21 공개",
+      "about": "창작자 소개에 따르면 산타가 중국 동북 지역의 중앙난방과 아파트 관리사무소를 접하며 지역 친구 세 명을 만나는 이야기입니다. 친숙한 외부인 캐릭터를 낯선 생활환경에 넣었을 때, 설명보다 문화적 충돌과 반응으로 웃음을 만드는 방식의 참고 후보입니다.",
+      "link": "https://www.xinpianchang.com/a13909997?from=IndexPick&index=5&part=%E7%BC%96%E8%BE%91%E7%B2%BE%E9%80%89",
+      "label": "新片场 공식 창작자 작품 페이지",
+      "check": "공식 편집 선정 목록의 창작자·길이 및 작품 페이지 공개일 대조 · Chrome HTTP/2 연결 오류로 본편 및 한국 내 재생 미확인"
+    }
+  ],
+  "exercise": "캐릭터 하나로 8초 세로 영상 두 버전을 만들어 보세요. 동일한 카메라, 조명, 동작을 유지한 채 A는 정면 기준으로만 얼굴을 맞추고 B는 정면과 3/4 시점에서 눈·볼·턱의 인상이 같은지 점검해 수정합니다. 중립 표정과 동작의 정점에서 네 프레임을 비교하고, 어느 버전이 같은 캐릭터로 더 일관되게 읽히는지 확인하세요."
+}
