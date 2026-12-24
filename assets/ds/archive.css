@@ -1,0 +1,33 @@
+
+.dfn-archive-nav,.dfn-archive-links{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.dfn-archive-primary{background:#222;color:#fff;border-color:#222}
+.dfn-archive-summary{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 24px;font-size:12px}
+.dfn-archive-summary strong,.dfn-archive-summary time{font-weight:600}
+.dfn-archive-heading{font-size:14px;margin:0}
+.dfn-archive-count{margin:9px 0 12px;font-size:12px}
+.dfn-archive-card{min-width:0}
+.dfn-archive-card .dfn-card-title{margin:7px 0 0}
+.dfn-archive-meta{margin:2px 0 0;font-size:12px;line-height:18px}
+.dfn-archive-cover .dfn-cover-tag,.dfn-archive-cover .dfn-cover-cta{z-index:2}
+.dfn-date-art{display:grid;grid-template-rows:auto 1fr auto;align-items:center;padding:18% 8% 7%;
+ color:#242321;background:#e8e5dc;isolation:isolate;container-type:inline-size;line-height:1}
+.dfn-date-art::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.46;pointer-events:none;
+ background:repeating-linear-gradient(90deg,transparent 0 calc(100% / 12 - 1px),#2222 calc(100% / 12 - 1px) calc(100% / 12))}
+.dfn-date-art--1{background:#e7e5ef;color:#281d4b}
+.dfn-date-art--2{background:#dce7ef;color:#1d3143}
+.dfn-date-year,.dfn-date-edition{display:flex;align-items:center;justify-content:space-between;gap:6px;
+ font-size:clamp(8px,3.25cqi,13px);font-weight:600;letter-spacing:.08em}
+.dfn-date-year{border-bottom:1px solid currentColor;padding-bottom:7px}
+.dfn-date-edition{border-top:1px solid currentColor;padding-top:7px}
+.dfn-date-art strong{margin-top:-.04em;font-size:clamp(42px,26cqi,126px);font-variant-numeric:tabular-nums;
+ font-weight:600;letter-spacing:-.11em;white-space:nowrap}
+.dfn-date-art strong span{opacity:.65;margin-inline:.02em .055em}
+.dfn-archive-search{min-height:44px;max-width:100%;width:230px}
+.dfn-archive-footer{margin:34px 0 20px;padding-top:13px;border-top:1px solid #ededed;font-size:12px}
+.dfn-archive-footer p{margin:0}
+[hidden]{display:none!important}
+@media(max-width:500px){
+ .dfn-archive-nav .dfn-control{padding-inline:8px;font-size:12px}
+ .dfn-archive-search{min-width:0;width:100%}
+}
+
