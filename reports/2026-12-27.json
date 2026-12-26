@@ -1,0 +1,809 @@
+{
+  "date": "2026-12-27",
+  "status": "published",
+  "summary": "안지의 2화 단서와 Grotlings의 독창적 연재, SLICE의 고정 프레임 제작법, Night Shift의 대사 사이 호흡을 중심으로 선정했습니다.",
+  "period": "2026.12.20–26 KST 최근 7일 중심. 12/27 신규 업로드 및 별도 장기 아카이브 표시; 수치 관측 기간은 카드별 구분.",
+  "collected_at": "2026-12-27 07:02 KST",
+  "coverage_note": "인기 10개와 연구 10개, 총 20개. 글로벌 통합 실시간 순위가 아님. Monid 미연동. Douyin合集은 개별 조회와 다르고, Gary 일일 호의 관측값은 정확한 24h 증가가 아님. X는 EvalCases 공개 표본, Bilibili 직접 412, Douyin 일반 페이지만 확인. YouTube 공개 메타데이터 및 원작 설명 확인; 전체 재생·최대 화질·탄막 제거 미확인. 실제 연출·접근성 점수는 보류. 공식 이미지 미확보시 텍스트 표지.",
+  "monid": "not_connected",
+  "exercise": "90초 파일럿: 테이블 양쪽의 오리지널 인물 두 명과 접힌 영수증. 얼굴·의상·좌석·영수증 방향을 캐릭터/장소 참조로 잠근다. 한 명의 행동과 한 문장만 넣은 뒤 상대 반응을 0.5초 vs 2초로 두 버전 편집한다. 대사를 더하지 않고 의심이 선명해지는지 비교. SLICE의 끝 프레임 연결과 Night Shift의 감독이 공개한 반 박자 차이를 활용한다.",
+  "tracks": [
+    {
+      "track": "trend",
+      "title": "审判之外 · EP.02 端倪 (단서)",
+      "creator": "安吉-AnJ",
+      "region": "중국",
+      "date": "2026-09-07 (ID 기반 추정)",
+      "length": "미확인",
+      "tag": "7일合集 +75.77만",
+      "signal": "数智朋克 공개 Douyin合集 관측: 12/20 05:27 KST 9,649.37만 → 12/27 05:38 9,725.14만, +75.77만. 14화 공개 진행. 7일 11분 차이, 회차 합산·개별 영상 조회·순시청자와 다름.",
+      "source": "https://www.shuzhipunk.com/articles/k6JlUAtqSWi",
+      "notes": "데스노트×토미에 비공식 실사풍 팬메이드. 이미 본 첫 만남 대신 2화 端倪를 선택. 공식 게시물 설명은 LibTV 제작을 명시.",
+      "study": "노트라는 소품으로 감춰둔 정보와 상대의 의심을 전달하는 방식, 시선·손의 반응·대사의 공백을 연구. 전편 평가 아님.",
+      "links": [
+        [
+          "Douyin 원본",
+          "https://www.douyin.com/video/7682751219680436977"
+        ],
+        [
+          "공식 단독 플레이어",
+          "https://open.douyin.com/player/video?vid=7682751219680436977&autoplay=0&mode=pc"
+        ],
+        [
+          "근거",
+          "https://www.shuzhipunk.com/articles/k6JlUAtqSWi"
+        ]
+      ],
+      "access": "Douyin 공개 주소와 작품 ID는 아카이브에서 일치. 원본 요청은 일반 페이지, 실제 재생·HD·전체 공개 미확인. 점수 보류.",
+      "feature": true
+    },
+    {
+      "track": "trend",
+      "title": "Zoro vs The Strongest Kaiju",
+      "creator": "Sir Grin",
+      "region": "미확인",
+      "date": "2026-12-22",
+      "length": "4:18",
+      "tag": "YouTube 179.3만",
+      "signal": "Gary 12/26호 156.5만 누적 표기 → 12/27 06:59 KST 원본 1,793,029회. 약 22.8만 차이, 집계 시각 불명으로 정확한 24h 증가 아님.",
+      "source": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+      "notes": "원피스×괴수 8호 비공식 AI 팬 애니메이션. 제작자 원문이 일본어 더빙·영어 자막을 명기. 도구는 제휴 링크 외 특정 못함.",
+      "study": "이질적 세계관에서 원작 인물의 실루엣·액션 동기·공간 연결을 점검.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=W0TyYY5f3ro"
+        ],
+        [
+          "근거",
+          "https://lab.ytdeepsea.com/radar/2026-12-26/"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": true,
+      "yt": "W0TyYY5f3ro"
+    },
+    {
+      "track": "trend",
+      "title": "The Grotlings · EP.14 EUGENE GETS JACKED",
+      "creator": "The Grotlings",
+      "region": "미확인",
+      "date": "2026-12-21",
+      "length": "2:57",
+      "tag": "YouTube 22.98만",
+      "signal": "12/27 06:59 KST 원본 229,750 누적 조회. 12/21 공개, 증가량 미확인.",
+      "source": "https://www.youtube.com/watch?v=XBTIlZafTRo",
+      "notes": "SOLO가 집필·디자인·연출한 연재 블랙코미디. Midjourney 캐릭터·Seedance 2.5 영상·DaVinci Resolve 편집 공개.",
+      "study": "같은 주인공의 독특한 얼굴과 체형을 유지하면서 회차별 상황 반전을 설계하는 법.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=XBTIlZafTRo"
+        ],
+        [
+          "EP.13 MUG SHOT",
+          "https://www.youtube.com/watch?v=NL4LuKziy-8"
+        ],
+        [
+          "시리즈 전체",
+          "https://www.youtube.com/playlist?list=PLejAnFvliIGw"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": true,
+      "yt": "XBTIlZafTRo"
+    },
+    {
+      "track": "trend",
+      "title": "OUT OF LINE · EP.01 OUTBREAK",
+      "creator": "CLIFF STUDIO",
+      "region": "한국",
+      "date": "2026-11-02",
+      "length": "7:05",
+      "tag": "주간 +42.7만",
+      "signal": "OpenMicroDrama 12/14–21 YouTube AI 드라마 표본 주간 +42.7만. 12/27 06:59 KST 공식 누적 3,198,499회. 이전 리포트 EP.04와 다른 회차.",
+      "source": "https://openmicrodrama.com/ai-dramas",
+      "notes": "CLIFF 오리지널 AI BL 드라마, 캠퍼스 위기 속 엇갈린 인물 관계. 제작자 인간 집필·연출+생성형 AI 명기.",
+      "study": "같은 에피소드에서 인물의 목표가 엇갈리는 설정과 위기 전에 관계를 소개하는 순서 연구.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=KWEGt6pB8Dw"
+        ],
+        [
+          "공식 확장판 안내",
+          "https://watchcliff.com/go/x1yhlddu"
+        ],
+        [
+          "근거",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "YouTube 공개 편집판 메타데이터 확인. 제작자가 더 긴 확장판을 따로 안내하며 1화 확장판 무료라고 명기. 전체 시리즈 무료 여부·화질 미확인. 추천 점수 보류.",
+      "feature": false,
+      "yt": "KWEGt6pB8Dw"
+    },
+    {
+      "track": "trend",
+      "title": "平泽唯 vs 伏黑甚尔",
+      "creator": "Mo_n1",
+      "region": "중국",
+      "date": "미확인 (12/25–26 관측)",
+      "length": "미확인",
+      "tag": "관측 +5.5만",
+      "signal": "Gary 12/25호 Bilibili 310.6만 → 12/26호 316.1만 누적; 두 호 차이 +5.5만, 집계 시각·공개일 미확인.",
+      "source": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+      "notes": "케이온×주술회전 비공식 팬 애니메이션. AI 영상 레이더의 크로스오버 사례.",
+      "study": "등장인물의 시각적 특징과 움직임 리듬이 장르 전환에도 유지되는지 확인할 후보.",
+      "links": [
+        [
+          "Bilibili 원문",
+          "https://www.bilibili.com/video/BV13sU5zAEji"
+        ],
+        [
+          "12/25 근거",
+          "https://lab.ytdeepsea.com/radar/2026-12-25/"
+        ],
+        [
+          "12/26 근거",
+          "https://lab.ytdeepsea.com/radar/2026-12-26/"
+        ]
+      ],
+      "access": "Bilibili 원본 요청 412. 공식 원본 링크는 레이더에서 확인했으나 시청·화질·무료 범위 미확인. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "低山臭水遇知音 · 고장극 단편",
+      "creator": "悠悠小漫",
+      "region": "중국",
+      "date": "2026-12-21 (ID 기반 추정)",
+      "length": "미확인",
+      "tag": "Douyin 좋아요 14만",
+      "signal": "Gary 12/26호 Douyin 좋아요 14만 관측. 조회수·증가량·개별 취득 시각 미공개.",
+      "source": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+      "notes": "레이더에 원본 고장 AI 만극으로 소개. 타 영상과 묶이지 않게 정확한 원문 ID 제시.",
+      "study": "정서·인물 관계를 짧은 고장극에서 어떻게 드러내는지 살펴볼 후보. 장면은 미확인.",
+      "links": [
+        [
+          "Douyin 원본",
+          "https://www.douyin.com/video/7721735819400193683"
+        ],
+        [
+          "근거",
+          "https://lab.ytdeepsea.com/radar/2026-12-26/"
+        ]
+      ],
+      "access": "원본 요청은 일반 Douyin 페이지. 정확한 영상 메타·화질·재생 미확인. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "Miki and Ronin: No Returns",
+      "creator": "@jboogx_creative",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "미확인",
+      "tag": "X 7.55만",
+      "signal": "12/26 EvalCases 관측 75,479 조회, 약 2,300 좋아요·928 북마크·159 재게시, 17 댓글. 누적.",
+      "source": "https://www.evalcases.com/cases/miki-and-ronin-no-returns",
+      "notes": "두 인물의 크리스마스 단편. Midjourney V9·Kling 4.5 Preview 기반으로 소개.",
+      "study": "반복되는 고유 캐릭터와 짧은 휴일 에피소드의 관계성 연구.",
+      "links": [
+        [
+          "X 원본",
+          "https://x.com/jboogx_creative/status/2136407128348950824"
+        ],
+        [
+          "근거",
+          "https://www.evalcases.com/cases/miki-and-ronin-no-returns"
+        ]
+      ],
+      "access": "EvalCases가 정확한 작성자·X 게시물·수치 연결. X 직접 응답에서 영상 미확인, 실제 무료 범위·화질·재생 확인 불가. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "Reze’s First Day at Division 4",
+      "creator": "@double_burger_2",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "미확인",
+      "tag": "X 6.13만",
+      "signal": "12/26 EvalCases 관측 61,261 조회, 약 1,000 좋아요·465 북마크·104 재게시. 누적.",
+      "source": "https://www.evalcases.com/cases/reze-division-4-chainsaw-man-kling-4-5",
+      "notes": "체인소맨 What If 비공식 팬메이드 1화, Kling 4.5. 12/25 소개 Reze & Denji와 다른 제작자·게시물.",
+      "study": "가상의 새 소속과 인물 관계를 첫 회에 소개하는 방법.",
+      "links": [
+        [
+          "X 원본",
+          "https://x.com/double_burger_2/status/2136388034954489927"
+        ],
+        [
+          "근거",
+          "https://www.evalcases.com/cases/reze-division-4-chainsaw-man-kling-4-5"
+        ]
+      ],
+      "access": "EvalCases가 정확한 작성자·X 게시물·수치 연결. X 직접 응답에서 영상 미확인, 실제 무료 범위·화질·재생 확인 불가. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "Minato and Kushina Meet Their Grandson",
+      "creator": "@ArsKhafid",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "미확인",
+      "tag": "X 16만",
+      "signal": "12/26 EvalCases 관측 159,998 조회·약 4,900 좋아요·1,700 북마크·558 재게시. 누적.",
+      "source": "https://www.evalcases.com/cases/minato-kushina-meet-grandson-kling",
+      "notes": "나루토 비공식 팬메이드, 3세대 가족 재회 상상 장면. Kling 4.5.",
+      "study": "팬덤이 알고 있는 과거 관계를 활용해 재회 감정을 압축하는 구도/반응 연구.",
+      "links": [
+        [
+          "X 원본",
+          "https://x.com/ArsKhafid/status/2136337392311447623"
+        ],
+        [
+          "근거",
+          "https://www.evalcases.com/cases/minato-kushina-meet-grandson-kling"
+        ]
+      ],
+      "access": "EvalCases가 정확한 작성자·X 게시물·수치 연결. X 직접 응답에서 영상 미확인, 실제 무료 범위·화질·재생 확인 불가. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "Dune EP.06: The Atomics Awaken",
+      "creator": "@anglina0514",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "미확인",
+      "tag": "X 17.69만",
+      "signal": "12/26 EvalCases 관측 176,878 조회·약 2,500 좋아요·953 북마크·167 재게시. 누적.",
+      "source": "https://www.evalcases.com/cases/dune-episode-6-atomics-kling",
+      "notes": "Dune 비공식 팬메이드 6회차, Kling 4.5; 사막과 군중의 스케일을 강조하는 클립으로 소개.",
+      "study": "인물 크기 대비와 공간의 일관성, 연속 에피소드의 시각적 세계관 연구.",
+      "links": [
+        [
+          "X 원본",
+          "https://x.com/anglina0514/status/2136310969509044351"
+        ],
+        [
+          "근거",
+          "https://www.evalcases.com/cases/dune-episode-6-atomics-kling"
+        ]
+      ],
+      "access": "EvalCases가 정확한 작성자·X 게시물·수치 연결. X 직접 응답에서 영상 미확인, 실제 무료 범위·화질·재생 확인 불가. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "quality",
+      "title": "SLICE",
+      "creator": "Magnific",
+      "region": "미확인",
+      "date": "2026-09-07",
+      "length": "2:22",
+      "tag": "제작 워크플로우",
+      "signal": "2026-09 아카이브. 원본 제작자 크레딧과 2:22 확인. 조회 16,777(12/27 관측).",
+      "source": "https://www.youtube.com/watch?v=p2WiG5H-pOg",
+      "notes": "Alejandro Pereira 집필·연출. 레코드 가게 직원 두 명, 유기견과 피자 트럭. Seedance 2.5 영상, Seedream 캐스트·세트 레퍼런스, DaVinci Resolve 편집.",
+      "study": "공식 설명: 30초 클립 3개+마무리+타이틀, 29.15초 고정 프레임을 다음 클립에 전달. 대사 호흡과 캐릭터 유지 방법을 비교. 12/26 제작 글 확인했으나 오늘 재접근 403으로 원본 설명 중심.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=p2WiG5H-pOg"
+        ],
+        [
+          "제작자 작업 설명",
+          "https://www.magnific.com/blog/slice-ai-short-film-seedance-2-5/"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": true,
+      "yt": "p2WiG5H-pOg"
+    },
+    {
+      "track": "quality",
+      "title": "Night Shift · EP.02 Tracking",
+      "creator": "Mike Staniforth",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "2:07",
+      "tag": "호흡·연속성",
+      "signal": "Latent Matinee 12/26 추가, 12/25 신작. 제작자 원문 PixVerse V7·Agentic Canvas 확인.",
+      "source": "https://latentmatinee.com/films/night-shift-mike-staniforth/",
+      "notes": "Mike Staniforth 호러 코미디. 숍에서 이상한 VHS를 재생하는 두 직원의 두 번째 회차.",
+      "study": "EP.1 설명에서 감독은 문에 손을 대기 전 0.5초 차이가 웃음/긴장을 바꾼다고 명시. 캐릭터 시트·고정 장소·숏 연결 비교.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=L-yHOtxdw3o"
+        ],
+        [
+          "EP.01 원본",
+          "https://www.youtube.com/watch?v=wJVkqzAbghI"
+        ],
+        [
+          "제작자 시리즈",
+          "https://mikestaniforth.com/night-shift"
+        ],
+        [
+          "근거",
+          "https://latentmatinee.com/films/night-shift-mike-staniforth/"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": true,
+      "yt": "L-yHOtxdw3o"
+    },
+    {
+      "track": "quality",
+      "title": "Before the Show · EP.02 Six Whole Lines",
+      "creator": "Magnific",
+      "region": "미확인",
+      "date": "2026-12-16",
+      "length": "19:21",
+      "tag": "다중 시점 연구",
+      "signal": "12/15 공개 아카이브. Magnific 공식 19:21, 원본에 감독 Cristina Polo 및 AI visuals 크레딧.",
+      "source": "https://latentmatinee.com/films/before-the-show/episodes/2/",
+      "notes": "학교 연극에서 여섯 대사를 맡은 Hugo의 이야기. 1화 Nora가 본 하루를 다른 시점으로 다시 구성.",
+      "study": "동일 사건에 두 인물의 해석을 부여하는 구조. 첫 회와 같은 장소·표정·대사 반복에서 달라지는 정보 연구.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=ISMfkX5-rrE"
+        ],
+        [
+          "EP.01 Nora",
+          "https://www.youtube.com/watch?v=_Fi8fZi7d-0"
+        ],
+        [
+          "제작사 X 공지",
+          "https://x.com/magnific/status/2132868295183179781"
+        ],
+        [
+          "근거",
+          "https://latentmatinee.com/films/before-the-show/episodes/2/"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": true,
+      "yt": "ISMfkX5-rrE"
+    },
+    {
+      "track": "quality",
+      "title": "UPGRADE",
+      "creator": "Benhamin_AI",
+      "region": "미확인",
+      "date": "2026-12-26",
+      "length": "1:31",
+      "tag": "RUN:TIME 수상 표기",
+      "signal": "12/25 공개. 공식 제목과 Latent Matinee에 Higgsfield RUN:TIME Winner 표기. 수상 세부 등급 미확인.",
+      "source": "https://latentmatinee.com/films/upgrade-benhamin/",
+      "notes": "인간 스트레스를 덜어 주는 로봇으로 수익을 얻는 남자. 91초 SF 풍자, 사용 모델 미공개.",
+      "study": "소품과 로봇을 통해 드러나는 관계 역전, 90초 내 하나의 질문으로 서사를 닫는 방법.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=8cYFV_stads"
+        ],
+        [
+          "근거",
+          "https://latentmatinee.com/films/upgrade-benhamin/"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": false,
+      "yt": "8cYFV_stads"
+    },
+    {
+      "track": "quality",
+      "title": "BOXING DAY",
+      "creator": "The DING",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "1:25",
+      "tag": "미니어처 질감",
+      "signal": "12/25 공개, 원본 설명 Seedance 2.6 및 Woody-Mation 스타일.",
+      "source": "https://latentmatinee.com/films/boxing-day-the-ding/",
+      "notes": "The DING의 곰 인형 Ali가 크리스마스를 앞두고 훈련하는 85초 오리지널 애니메이션.",
+      "study": "나무 같은 질감과 비례를 유지하는 미술 설정, 사전 기대와 마지막 관계 반전의 압축.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=YQ_hLCbZbHw"
+        ],
+        [
+          "근거",
+          "https://latentmatinee.com/films/boxing-day-the-ding/"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": false,
+      "yt": "YQ_hLCbZbHw"
+    },
+    {
+      "track": "quality",
+      "title": "AFTERLIGHT · Part Two: Borrowed Light",
+      "creator": "Three Lights Films",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "20:29",
+      "tag": "SF 연속 서사",
+      "signal": "12/25 공개, 원본 20:29; 전편 Part One 12/24 공개도 확인.",
+      "source": "https://genwave.tv/en/video/9009afbb-1416-46af-8080-a59e6f7a1fd3",
+      "notes": "Three Lights Films의 오리지널 SF. Lyra와 Orion이 새로운 세계에 도착하고 지구의 자매가 신호를 기다린다. AI 영상·음성 제작 표기.",
+      "study": "시리즈에서 반복되는 세 번의 신호, 떨어진 두 장소의 교차 편집, SF의 감정적 연결 장치 연구.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=_IjFH1eVmmQ"
+        ],
+        [
+          "Part One",
+          "https://www.youtube.com/watch?v=eUN4eLg2W9w"
+        ],
+        [
+          "근거",
+          "https://genwave.tv/en/video/9009afbb-1416-46af-8080-a59e6f7a1fd3"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": false,
+      "yt": "_IjFH1eVmmQ"
+    },
+    {
+      "track": "quality",
+      "title": "First Time Here?",
+      "creator": "KarimAI",
+      "region": "미확인",
+      "date": "2026-12-26",
+      "length": "2:24",
+      "tag": "반복 대사·반전",
+      "signal": "Genwave의 제작자 이름·VideoObject·업로드 시각 및 작품 설명 확인. 신규 업로드이며 인기 순위 아님.",
+      "source": "https://genwave.tv/en/video/fff3143e-7f43-4150-94f3-aa88370e7bcf",
+      "notes": "같은 라멘집에 매일 오는 남자와 같은 질문을 던지는 여자. 제작자 설명에 Higgsfield 명기.",
+      "study": "첫 장면을 다시 해석하게 만드는 반복 대사와 마지막 정보 전환.",
+      "links": [
+        [
+          "Genwave 제작자 게시물",
+          "https://genwave.tv/en/video/fff3143e-7f43-4150-94f3-aa88370e7bcf"
+        ]
+      ],
+      "access": "공개 작품 페이지와 작성자 정보 확인. 실제 영상 재생·화질·무료 전체 접근 미확인. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "quality",
+      "title": "UNSEEN WARMTH",
+      "creator": "Silver",
+      "region": "미확인",
+      "date": "2026-12-27",
+      "length": "2:51",
+      "tag": "미묘한 감정",
+      "signal": "Genwave의 제작자 이름·VideoObject·업로드 시각 및 작품 설명 확인. 신규 업로드이며 인기 순위 아님.",
+      "source": "https://genwave.tv/en/video/0a16591c-5dec-4869-ae48-bb406866c2d2",
+      "notes": "작은 마을의 새해 전날, 말하지 못한 감정을 가진 사람들 사이에 눈이 내린다. Silver 집필·연출·편집, 영상 Cuddler 사용 명기.",
+      "study": "FOYEGE 비교: 대사가 아니라 인물 간의 거리·시선·눈이라는 공통 환경으로 감정을 전달하는지 관찰.",
+      "links": [
+        [
+          "Genwave 제작자 게시물",
+          "https://genwave.tv/en/video/0a16591c-5dec-4869-ae48-bb406866c2d2"
+        ]
+      ],
+      "access": "공개 작품 페이지와 작성자 정보 확인. 실제 영상 재생·화질·무료 전체 접근 미확인. 점수 보류.",
+      "feature": false
+    },
+    {
+      "track": "quality",
+      "title": "BOUSSADIA",
+      "creator": "zouba pav",
+      "region": "튀니지 배경",
+      "date": "2026-09-13",
+      "length": "12:44",
+      "tag": "세계관·비언어",
+      "signal": "9/13 공개 아카이브. 공식 원본 12:44, AI/Higgsfield 태그, Latent Matinee 12/24 추가.",
+      "source": "https://latentmatinee.com/films/boussadia/",
+      "notes": "Zoubeir Jlassi의 튀니지 설화를 재구성한 판타지. 물을 찾아가는 말 없는 거인과 고아.",
+      "study": "언어 대신 소품·몸짓·크기 대비로 인물의 관계를 설계하고 지역 설화를 독자적 미술로 만드는 방법.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=KE4cBS3OQZ0"
+        ],
+        [
+          "근거",
+          "https://latentmatinee.com/films/boussadia/"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": false,
+      "yt": "KE4cBS3OQZ0"
+    },
+    {
+      "track": "quality",
+      "title": "STRANGE WATER",
+      "creator": "ActuallyMovies",
+      "region": "미확인",
+      "date": "2026-12-15",
+      "length": "19:22",
+      "tag": "폐쇄 공간 연출",
+      "signal": "12/15 KST 공개 아카이브, 19:22, 12/27 메타 누적 72,359.",
+      "source": "https://genwave.tv/en/video/784b994d-e268-4c7f-b9fa-1448694f1305",
+      "notes": "해양 생물학자가 북해 탐사선에서 기이한 신호를 추적하는 AI SF.",
+      "study": "잠수정/해상 구조물 같은 제한된 장소에서 방향 일관성과 인물의 반응을 긴장감으로 연결하는 방법.",
+      "links": [
+        [
+          "YouTube 원본",
+          "https://www.youtube.com/watch?v=9Kg0cMV2PrI"
+        ],
+        [
+          "근거",
+          "https://genwave.tv/en/video/784b994d-e268-4c7f-b9fa-1448694f1305"
+        ]
+      ],
+      "access": "공식 YouTube 공개 페이지·제목·러닝타임·재생 가능 메타데이터 확인. 전편 재생·실제 화질 미확인, 접근성/연출 점수 보류.",
+      "feature": false,
+      "yt": "9Kg0cMV2PrI"
+    }
+  ],
+  "cover_manifest": [
+    {
+      "id": 1,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 2,
+      "image_source": "https://i.ytimg.com/vi/W0TyYY5f3ro/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/02-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 14826,
+          "gitsha": "aa23472617b902e1e60c279348ce93c0af5fee66"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/02-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 53368,
+          "gitsha": "0435baf13f95d25e47b83c61a31e5c3b9a81c38a"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image_source": "https://i.ytimg.com/vi/XBTIlZafTRo/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/03-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 15368,
+          "gitsha": "918d6156f88c6a46a780a40dd5a5dfff1c332e4e"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/03-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 52274,
+          "gitsha": "d9da99e09c8ac2aeecaf426c197ad628b385e931"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image_source": "https://i.ytimg.com/vi/KWEGt6pB8Dw/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/04-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 7726,
+          "gitsha": "744230e9e236da3d17d36bccf4bf248a29c2691e"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/04-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 21224,
+          "gitsha": "b65cffe31b6d7b7549ef6722259a68925f98a2d0"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 6,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 7,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 8,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 9,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 10,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 11,
+      "image_source": "https://i.ytimg.com/vi/p2WiG5H-pOg/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/11-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 9910,
+          "gitsha": "d0f3b8706879b7cd23b7ab8dcfdc2303d8d4b1be"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/11-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 31286,
+          "gitsha": "83b3dbfcfeab97c84d26005197b1898587518bf0"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image_source": "https://i.ytimg.com/vi/L-yHOtxdw3o/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/12-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 9484,
+          "gitsha": "d54b0017bd41e006cc2b45a2da3898c59519cbd9"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/12-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 31312,
+          "gitsha": "cd222345e59a9d5625e42d3717a069a7ecbe7634"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "image_source": "https://i.ytimg.com/vi/ISMfkX5-rrE/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/13-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 14302,
+          "gitsha": "c451187e8a93df48a8c46d57f9ad297b3ed1b45d"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/13-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 48036,
+          "gitsha": "0ca133f633550a47a8d2dd5f63bce64590c9125b"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "image_source": "https://i.ytimg.com/vi/8cYFV_stads/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/14-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 8482,
+          "gitsha": "0adda8162a19cdbb350669a603adeebd01ebde3e"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/14-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 25904,
+          "gitsha": "cae11fb0a3d8ae383b0dca9ee980ea3fc2174932"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "image_source": "https://i.ytimg.com/vi/YQ_hLCbZbHw/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/15-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 25126,
+          "gitsha": "3981ed9e31d3823a56bbb2949f83826c029fe05c"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/15-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 91886,
+          "gitsha": "c700cc24d3b5199f18d0c57b0fa0a6aee85e56f8"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "image_source": "https://i.ytimg.com/vi/_IjFH1eVmmQ/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/16-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 23852,
+          "gitsha": "5452dbecf57ada97cbc2d0d284be6081c4585e76"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/16-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 86210,
+          "gitsha": "d79f9e3345ed4f0f68a21a8a40acd70f85861b00"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 18,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 19,
+      "image_source": "https://i.ytimg.com/vi/KE4cBS3OQZ0/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/19-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 13578,
+          "gitsha": "cf73a48ae185af4b99482a2c5bf0564684120f8b"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/19-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 59520,
+          "gitsha": "dcbf6ade8767a2f9750f760c24bfb965f3dead0d"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "image_source": "https://i.ytimg.com/vi/9Kg0cMV2PrI/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-27/20-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 17912,
+          "gitsha": "b1d928be36eb439318c15e360dcc0888a0fdeaf9"
+        },
+        {
+          "path": "assets/video-covers/2026-12-27/20-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 79544,
+          "gitsha": "1c5e0c7d038c4fc0cb360f374f0d55701fe180b7"
+        }
+      ]
+    }
+  ]
+}
