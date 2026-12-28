@@ -1,0 +1,880 @@
+{
+  "date": "2026-12-29",
+  "status": "published",
+  "summary": "새 7일 증가 표본과 Douyin 반응 급성장, 한국 AI 단편의 실제 제작 보드 및 Nexus 공간 연속성 연구.",
+  "period": "2026-12-22~28 KST 최근 7일(차트별 OpenMicroDrama 12/21→28, Gary 12/27~28, EvalCases 12/28 공개 관측. 연구 아카이브는 별도 공개일.)",
+  "collected_at": "2026-12-29 07:05 KST",
+  "coverage_note": "인기 10·연구 10. OpenMicroDrama YouTube AI 드라마 35개 채널 표본, 756개 최근 영상 집계, Top50; Shorts·팬영화 등 제외. Gary·EvalCases의 플랫폼별 관측은 누적 및 일부 반올림 차이로, 전 세계 실시간 인기 순위 아님. 12/29 Gary 새 호는 미등록(404), 12/28 최신 사용. 공식 YouTube 메타데이터 상태 OK와 공개 제목 일치 확인, Douyin/X 개별 플레이어 재생은 미확인. THE CRITIC 공식 보드·플레이어 메타데이터 실제 Chrome 확인. 모든 작품의 전편·화질 점수 미확인; 미확인 항목에는 점수 부여하지 않음. 공식 작품별 이미지 확보 상황은 카드 표지에 따름. Monid 미연동.",
+  "monid": "not_connected",
+  "exercise": "오늘 40초 파일럿: 두 인물의 인사와 한 가지 소품을 고정한다. 1) 와이드 숏에서 인물 위치·시선 축을 확정 2) 와이드 스틸을 참조해서 상대의 얼굴 클로즈업 2개 생성 3) 소품을 먼저 보여주는 A안과 상대 반응을 먼저 보여주는 B안 비교. 각 4컷, 같은 얼굴·의상·공간, 대사 없이 관객이 관계 변화를 읽는지 확인.",
+  "tracks": [
+    {
+      "track": "trend",
+      "title": "地府实习生 · 지하세계 인턴 2화 〈来生〉",
+      "creator": "大西",
+      "region": "중국",
+      "date": "2026-12-25 (게시 ID 추정)",
+      "length": "길이 미확인",
+      "tag": "Douyin +약 19.1만 좋아요",
+      "signal": "Gary 12/27 26.1만 → 12/28 45.2만 좋아요 (반올림된 누적값 차이 약 +19.1만). 어제 1화에서 후속 링크만 소개했으나 이번엔 2화 독립 성장 근거가 확인됨.",
+      "source": "https://www.douyin.com/video/7722985626911460644",
+      "notes": "윤회와 다음 생을 다루는 창작 AI 애니메이션. 즉몽 AI 창작 프로그램 표기.",
+      "study": "전생·다음 생을 동일 인물의 선택과 연결해 다음 회차를 기다리게 만드는 서사 구조를 연구.",
+      "links": [
+        [
+          "Douyin 원문",
+          "https://www.douyin.com/video/7722985626911460644"
+        ],
+        [
+          "공식 단독 플레이어 후보",
+          "https://open.douyin.com/player/video?vid=7722985626911460644&autoplay=0&mode=pc"
+        ],
+        [
+          "12/28 관측",
+          "https://lab.ytdeepsea.com/radar/2026-12-28/"
+        ],
+        [
+          "12/27 관측",
+          "https://lab.ytdeepsea.com/radar/2026-12-27/"
+        ]
+      ],
+      "access": "집계에서 원문 ID·제목 확인. 게시물 및 공식 단독 플레이어 HTTP 200이나 작품별 영상 메타데이터·실제 재생 미확인. 무료 범위·화질·탄막 보류.",
+      "feature": true
+    },
+    {
+      "track": "trend",
+      "title": "수학 선생님 VS 체육 선생님",
+      "creator": "十二海里",
+      "region": "중국",
+      "date": "2026-12-25 (게시 ID 추정)",
+      "length": "길이 미확인",
+      "tag": "Douyin +약 16만 좋아요",
+      "signal": "Gary 12/27 3.2만 → 12/28 19.2만 좋아요: 반올림 누적값 차이 약 +16만 (정밀 실시간 증가량 아님).",
+      "source": "https://www.douyin.com/video/7723166512885845274",
+      "notes": "학교 과목 간 관계를 판타지 대결로 변주한 AI 애니메이션, LibTV 제작 표기.",
+      "study": "교과별 인물 성격과 대결 규칙을 명확히 구분해 짧은 에피소드로 확장하는 방식.",
+      "links": [
+        [
+          "Douyin 원문",
+          "https://www.douyin.com/video/7723166512885845274"
+        ],
+        [
+          "공식 단독 플레이어 후보",
+          "https://open.douyin.com/player/video?vid=7723166512885845274&autoplay=0&mode=pc"
+        ],
+        [
+          "12/28 관측",
+          "https://lab.ytdeepsea.com/radar/2026-12-28/"
+        ],
+        [
+          "12/27 관측",
+          "https://lab.ytdeepsea.com/radar/2026-12-27/"
+        ]
+      ],
+      "access": "집계에서 원문 ID·제목 확인. 게시물 및 공식 단독 플레이어 HTTP 200이나 작품별 영상 메타데이터·실제 재생 미확인. 무료 범위·화질·탄막 보류.",
+      "feature": true
+    },
+    {
+      "track": "trend",
+      "title": "The Last King Has One Night To Save The Elves · AGE OF KINGDOMS",
+      "creator": "Epic AI Films",
+      "region": "미확인",
+      "date": "2026-12-25",
+      "length": "1시간 43분 38초",
+      "tag": "YouTube 주간 +75.8만",
+      "signal": "OpenMicroDrama 12/21→28 AI 드라마 표본 3위, 신규 +758K. 차트의 제목은 The Orc They All Feared Came Back To Save Them, 같은 ID의 원본 현재 제목과 다름. 원본 메타데이터 12/29 KST 확인: 누적 810,810회.",
+      "source": "https://www.youtube.com/watch?v=YxdXCVLkLKk",
+      "notes": "엘프들의 도시를 지키는 오크의 판타지 장편. AI 제작 채널의 시리즈 세계관.",
+      "study": "조연에서 구원자로 전환되는 인물의 동기와 장편의 갈등 분배.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=YxdXCVLkLKk"
+        ],
+        [
+          "선정 근거",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": true,
+      "yt": "YxdXCVLkLKk"
+    },
+    {
+      "track": "trend",
+      "title": "Two Weeks at Grandma’s House Turned Into Total Chaos!",
+      "creator": "Wendy's AI Movies",
+      "region": "나이지리아 배경",
+      "date": "2026-11-13",
+      "length": "9분 49초",
+      "tag": "YouTube 주간 +28.9만",
+      "signal": "OpenMicroDrama 12/21→28 AI 드라마 표본 18위 +289K, 별도 구독자 대비 성장 표본 2위 27배. 11월 공개이나 최근 성장 확인. 원본 메타데이터 12/29 KST 확인: 누적 2,090,665회.",
+      "source": "https://www.youtube.com/watch?v=51tomKplZ2E",
+      "notes": "세 젊은이와 엄격한 할머니의 생활 코미디. AI 드라마 채널.",
+      "study": "거창한 세계관 없이 세대 간 요구 차이로 장면마다 갈등을 바꾸는 방법.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=51tomKplZ2E"
+        ],
+        [
+          "선정 근거",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "51tomKplZ2E"
+    },
+    {
+      "track": "trend",
+      "title": "After 25 Years, He Almost Lost His Wife…",
+      "creator": "Dunvaris",
+      "region": "미확인",
+      "date": "2026-12-22",
+      "length": "28분 16초",
+      "tag": "YouTube 주간 +23.2만",
+      "signal": "OpenMicroDrama 12/21→28 AI 드라마 표본 22위 신규 +232K. 원본 메타데이터 12/29 KST 확인: 누적 237,678회.",
+      "source": "https://www.youtube.com/watch?v=6UAdq60ZaMg",
+      "notes": "오랜 결혼 생활에서 멀어진 부부가 관계를 다시 만드는 감정 서사.",
+      "study": "대사에 설명을 몰아 넣지 않고 일상 행동, 시선, 오래된 소품으로 거리감을 전달하는지 연구.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=6UAdq60ZaMg"
+        ],
+        [
+          "선정 근거",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "6UAdq60ZaMg"
+    },
+    {
+      "track": "trend",
+      "title": "LAST SEEN · Everyone on Earth Vanished",
+      "creator": "AI Trailer Cinema",
+      "region": "미확인",
+      "date": "2026-12-21",
+      "length": "1시간 3분 36초",
+      "tag": "YouTube 주간 +30.5만",
+      "signal": "OpenMicroDrama 12/21→28 표본 14위 신규 +305K. 원본 메타데이터 12/29 KST 확인: 누적 323,416회.",
+      "source": "https://www.youtube.com/watch?v=7klLfZIZ134",
+      "notes": "휴대전화에 온 낯선 메시지가 유일한 단서인 SF 생존 미스터리. AI 영상 채널.",
+      "study": "보이지 않는 상대와 한 명의 주인공만으로 긴장감을 이어가는 정보 공개 순서.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=7klLfZIZ134"
+        ],
+        [
+          "선정 근거",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "7klLfZIZ134"
+    },
+    {
+      "track": "trend",
+      "title": "Aizen vs Yhwach · Full Fight",
+      "creator": "warm insomnia",
+      "region": "미확인",
+      "date": "2026-12-23",
+      "length": "5분 57초",
+      "tag": "YouTube 누적 약 140.5만",
+      "signal": "Gary 12/28 누적 관측 140.5만 회. 공식 영상에는 Part 1–8 합본임이 명시됨. 증가율·순위 자료 아님. 원본 메타데이터 12/29 KST 확인: 누적 1,468,219회.",
+      "source": "https://www.youtube.com/watch?v=sg2LfFzxRB8",
+      "notes": "BLEACH 세계관의 비공식 AI 팬 애니메이션. 원작 IP와 팬 제작은 별개.",
+      "study": "여러 회차를 합본으로 묶을 때 행동 전후의 구도·공간 일관성을 비교.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=sg2LfFzxRB8"
+        ],
+        [
+          "선정 근거",
+          "https://lab.ytdeepsea.com/radar/2026-12-28/"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "sg2LfFzxRB8"
+    },
+    {
+      "track": "trend",
+      "title": "神墟诛邪录 · 중국 민속 호러",
+      "creator": "炸鸡排.（漫剧）",
+      "region": "중국",
+      "date": "2026-12-23 (게시 ID 추정)",
+      "length": "길이 미확인",
+      "tag": "Douyin 13.8만 좋아요",
+      "signal": "Gary 12/28 누적 좋아요 13.8만 관측, 증가량 아님.",
+      "source": "https://www.douyin.com/video/7722463827564621809",
+      "notes": "제작자가 개인 오리지널 AI 공포 애니메이션이고 각본까지 혼자 제작한다고 설명.",
+      "study": "문화적 소품과 그림자가 어떤 형식으로 공포의 규칙을 예고하는지 확인.",
+      "links": [
+        [
+          "Douyin 원문",
+          "https://www.douyin.com/video/7722463827564621809"
+        ],
+        [
+          "공식 단독 플레이어 후보",
+          "https://open.douyin.com/player/video?vid=7722463827564621809&autoplay=0&mode=pc"
+        ],
+        [
+          "12/28 관측",
+          "https://lab.ytdeepsea.com/radar/2026-12-28/"
+        ]
+      ],
+      "access": "집계에서 원문 ID·제목 확인. 게시물 및 공식 단독 플레이어 HTTP 200이나 작품별 영상 메타데이터·실제 재생 미확인. 무료 범위·화질·탄막 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "Celes Heart 외전 · The Angel Isn’t in the Photo?!",
+      "creator": "@RatteSub",
+      "region": "미확인",
+      "date": "2026-12-28 (X 게시 ID)",
+      "length": "길이 미확인",
+      "tag": "X 최근 관측",
+      "signal": "EvalCases 12/28 추가·공개 관측: 22K Views, 264 Likes, 0 Bookmarks, 8 Reposts, 7 Replies. 누적 관측, 글로벌 순위 아님.",
+      "source": "https://x.com/RatteSub/status/2137532946156495104",
+      "notes": "등불 축제의 단체 사진에서 한 인물이 사라지는 애니메이션 외전. Kling 4.5 Preview.",
+      "study": "사진이라는 한 장의 단서가 인물 관계와 미스터리를 동시에 만드는 에피소드 구조.",
+      "links": [
+        [
+          "X 원문",
+          "https://x.com/RatteSub/status/2137532946156495104"
+        ],
+        [
+          "관측 및 작품 정보",
+          "https://www.evalcases.com/cases/celes-heart-angel-missing-photo-kling"
+        ]
+      ],
+      "access": "공개 관측 페이지와 원문 링크 ID 확인, X 직접 재생·무료 범위·해상도 미확인. 감점 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "The Calling · EP.3",
+      "creator": "@NiphermeDave",
+      "region": "미확인",
+      "date": "2026-12-28 (X 게시 ID)",
+      "length": "길이 미확인",
+      "tag": "X 최근 관측",
+      "signal": "EvalCases 12/28 추가·공개 관측: 7.2K Views, 212 Likes, 22 Bookmarks, 106 Reposts, 104 Replies. 누적 관측, 글로벌 순위 아님.",
+      "source": "https://x.com/NiphermeDave/status/2137547282937700761",
+      "notes": "어두운 숲을 배경으로 하는 실사풍 연속 단편. Seedance 2.5, Seedream 5.5/Higgsfield.",
+      "study": "숲에서 인물의 이동 방향과 시선이 장면을 이어 주는지 확인. 조회수보다는 공유 반응이 있는 신작 후보.",
+      "links": [
+        [
+          "X 원문",
+          "https://x.com/NiphermeDave/status/2137547282937700761"
+        ],
+        [
+          "관측 및 작품 정보",
+          "https://www.evalcases.com/cases/seedance-2-5-the-calling-ep3-short-film"
+        ]
+      ],
+      "access": "공개 관측 페이지와 원문 링크 ID 확인, X 직접 재생·무료 범위·해상도 미확인. 감점 보류.",
+      "feature": false
+    },
+    {
+      "track": "quality",
+      "title": "THE CRITIC",
+      "creator": "김제인 (Jane Kim)",
+      "region": "한국",
+      "date": "2026-12-17 (SVAIFF 상영 선정)",
+      "length": "8분",
+      "tag": "공식 제작 아카이브",
+      "signal": "SVAIFF Korea 12/17 심사위원 선정 상영작(수상 여부와 별개). 공식 대학 전시와 제작자 아카이브 교차 확인. 12/28 실제 Chrome 전체 영화 모달의 길이 480초·플레이어 준비 상태 확인.",
+      "source": "https://jane-0120.github.io/THECRITIC/#film",
+      "notes": "스마트 글래스에 판단을 맡기는 음식 비평가와 셰프의 이야기. Higgsfield 영상, Midjourney·GPT Image 제작 보완.",
+      "study": "SQ03 식당을 찾은 인물과 셰프의 시선을 보드에서 비교: 5번 접근, 6번 안경 발견으로 인사가 흔들리고, 7번 악수. 소품 대신 상대의 표정으로 사건을 먼저 전달하는 프리프로덕션 연구. 실제 영화 타임코드 아님.",
+      "links": [
+        [
+          "공식 영화 및 아카이브",
+          "https://jane-0120.github.io/THECRITIC/#film"
+        ],
+        [
+          "SQ03 시퀀스 보드",
+          "https://jane-0120.github.io/THECRITIC/sequences/sq-03/"
+        ],
+        [
+          "공식 영화제",
+          "https://korea.svaiff.com/screening"
+        ],
+        [
+          "학교 전시",
+          "https://sswudesign2026.com/visual-hwang/the-critic"
+        ]
+      ],
+      "access": "공식 전체 영화 모달이 열리고 480초 메타데이터 로드 확인, 로그인·유료 요구는 초기 화면에서 관찰되지 않음. 전편 재생·화질·연기 점수 미검증.",
+      "feature": true
+    },
+    {
+      "track": "quality",
+      "title": "Nexus · Killing the Hive Queen (EP.8 합본)",
+      "creator": "PJ Ace",
+      "region": "미확인",
+      "date": "2026-12-01",
+      "length": "17분 18초",
+      "tag": "공간 일관성 제작 노트",
+      "signal": "공식 17분 합본과 Latent Matinee Part I 제작 노트 대조. 11월 연재를 합본으로 묶은 연구 아카이브.",
+      "source": "https://www.youtube.com/watch?v=q6dMyc7jfoM",
+      "notes": "낯선 두 사람이 사슬로 연결된 상태에서 같은 공간을 빠져나가는 오리지널 판타지. Dreamina 제작 협업.",
+      "study": "Part I 노트: Seedance 와이드 숏으로 인물들의 위치를 결정하고 해당 스틸을 클로즈업의 위치 기준으로 재활용. 한 장면의 블로킹 → 클로즈업을 분리해서 제작해 보기.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=q6dMyc7jfoM"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/nexus-prison-break-part-one/"
+        ],
+        [
+          "합본 제작 노트",
+          "https://latentmatinee.com/films/nexus-killing-the-hive-queen/"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": true,
+      "yt": "q6dMyc7jfoM"
+    },
+    {
+      "track": "quality",
+      "title": "Created",
+      "creator": "The ShortFlix",
+      "region": "미확인",
+      "date": "2026-12-12",
+      "length": "9분 55초",
+      "tag": "제작 실패 사례 공개",
+      "signal": "제작자 공식 영상 설명 및 Latent Matinee 제작 노트에서 AI 도구 확인.",
+      "source": "https://www.youtube.com/watch?v=WNbVN4gjLOg",
+      "notes": "폐허를 걷는 로봇과 목각 인형을 만드는 노인의 대화로 풀어내는 SF. Saad Anwer 각본·감독, MiniMax H3/Seedance 2.5/MAGI-2/GPT Image.",
+      "study": "매 컷의 이미지를 바로 전 컷만 참조하면 얼굴과 소품이 서서히 변형될 수 있다는 제작 회고. 최초 캐릭터 시트를 계속 참조하며 고정된 손 소품을 확인.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=WNbVN4gjLOg"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/created-the-shortflix/"
+        ],
+        [
+          "제작자 메이킹",
+          "https://making-of-created.higgsfield.app"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": true,
+      "yt": "WNbVN4gjLOg"
+    },
+    {
+      "track": "quality",
+      "title": "Dear Santa · 디어 산타",
+      "creator": "변정훈 ByunJungHun",
+      "region": "한국",
+      "date": "2026-12-20",
+      "length": "17분 43초",
+      "tag": "SVAIFF 특별상",
+      "signal": "12/17 SVAIFF Korea AI 영화(서사) 특별상, 공식 수상 목록과 제작자 영상 대조.",
+      "source": "https://www.youtube.com/watch?v=lMGjr5EVCO8",
+      "notes": "변정훈 감독의 어린 시절 산타를 믿던 사람들을 위한 크리스마스 판타지. 구체 영상 제작 모델 미공개.",
+      "study": "아동기의 추억과 판타지의 분위기를 소품과 공간으로 현실화하는 방법을 본편에서 관찰.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=lMGjr5EVCO8"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/dear-santa-junghun-byun/"
+        ],
+        [
+          "공식 수상작",
+          "https://korea.svaiff.com/winners"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "lMGjr5EVCO8"
+    },
+    {
+      "track": "quality",
+      "title": "Flown · 수정 상영본",
+      "creator": "XJK",
+      "region": "중국",
+      "date": "2026-11-11",
+      "length": "6분 39초",
+      "tag": "SVAIFF AI 애니메이션 우수상",
+      "signal": "12/17 SVAIFF Korea AI 애니메이션 우수상. 공식 유튜브 11/11 수정본과 수상 목록 대조.",
+      "source": "https://www.youtube.com/watch?v=llvZGQSTOOk",
+      "notes": "날기를 꿈꾸는 닭과 무리의 탈출을 다룬 무대사 애니메이션. XJK(张金库), Nano Banana/Image 2.5/PixVerse Canvas/Seedance, Blender 프리비즈/DaVinci 편집.",
+      "study": "처음에 실패했던 날개 소품이 결말에서 의미가 바뀌는 반복과 회수. 대사 없는 시선·동선의 명료성 비교.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=llvZGQSTOOk"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/flown-xjk/"
+        ],
+        [
+          "공식 수상작",
+          "https://korea.svaiff.com/winners"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "llvZGQSTOOk"
+    },
+    {
+      "track": "quality",
+      "title": "KATA – ORIGAM-ME!",
+      "creator": "The DING",
+      "region": "미확인",
+      "date": "2026-12-28",
+      "length": "6분 51초",
+      "tag": "신문지·종이접기 세계",
+      "signal": "공식 제작자 원문 12/27 공개, AI 영화 태그. 제작 도구 세부 미공개.",
+      "source": "https://www.youtube.com/watch?v=VXgIZjfZUbw",
+      "notes": "접힌 종이가 정해진 역할을 거부하는 인물을 표현하는 오리지널 애니메이션. The DING 각본·감독.",
+      "study": "미술 재질 자체를 세계의 규칙과 캐릭터 변화의 행동으로 연결하는 방식.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=VXgIZjfZUbw"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/kata-the-ding/"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "VXgIZjfZUbw"
+    },
+    {
+      "track": "quality",
+      "title": "LIMEN · リーメン",
+      "creator": "dwlsdigital",
+      "region": "일본어 작품 / 제작자 지역 미확인",
+      "date": "2026-12-28",
+      "length": "4분 27초",
+      "tag": "감정 억제 심리극",
+      "signal": "Kling 4.5 Preview Animation Challenge 출품작(수상 미확인). 공식 제작자 12/27 원문.",
+      "source": "https://www.youtube.com/watch?v=dEMbFGbITvQ",
+      "notes": "감정을 드러내기 위험한 세계에서 일상을 반복하는 하마다의 심리 공포. 1990년대 일본 애니메이션 미술 언어를 참고했다고 제작자가 설명.",
+      "study": "매일 같은 출근 동작의 반복에서 표정이나 리듬의 작은 변화를 어떻게 갈등으로 만드는지 연구.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=dEMbFGbITvQ"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/limen-dwlsdigital/"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "dEMbFGbITvQ"
+    },
+    {
+      "track": "quality",
+      "title": "And Where Are We Going?",
+      "creator": "ODNGR",
+      "region": "미확인",
+      "date": "2026-09-12",
+      "length": "5분 51초",
+      "tag": "다큐멘터리형 블로킹",
+      "signal": "2026년 9월 공개, 12/28 Latent Matinee 추가. 제작자의 AI 사용 명시와 작품 소개 대조.",
+      "source": "https://www.youtube.com/watch?v=8tLProEe4J4",
+      "notes": "로봇과 네안데르탈인이 바닷가에서 배를 만들며 겪는 모큐멘터리. Seedance 2.5/GPT Image 2.",
+      "study": "고정 인터뷰, 멀리서 관찰하는 구도 등 다큐멘터리 문법을 가상 인물에게 적용한 방식을 제작 노트 기준으로 분석.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=8tLProEe4J4"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/and-where-are-we-going/"
+        ],
+        [
+          "제작 프로젝트",
+          "https://higgsfield.ai/@odngr/projects/and-where-are-we-going"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "8tLProEe4J4"
+    },
+    {
+      "track": "quality",
+      "title": "BRINE",
+      "creator": "Illustrated Cinema",
+      "region": "미확인",
+      "date": "2026-09-15",
+      "length": "8분 10초",
+      "tag": "무대사 다크 동화",
+      "signal": "9월 공개, 12/28 편집 아카이브 등록. Higgsfield Global Film Festival 출품작(수상 미확인).",
+      "source": "https://www.youtube.com/watch?v=DMlWrLLCuDM",
+      "notes": "Matteo Bernardini 감독의 바다와 인어를 소재로 한 무대사 동화.",
+      "study": "제작 인터뷰 요약에서 물고기 동작을 연구한 뒤 인어 전신을 보여주기보다 일부만 프레이밍. 생물의 불안정한 전체 생성 대신 컷의 시각 정보 제어를 연구.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=DMlWrLLCuDM"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/brine-matteo-bernardini/"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "DMlWrLLCuDM"
+    },
+    {
+      "track": "quality",
+      "title": "CATACOMBES",
+      "creator": "TUTO PREMIERE",
+      "region": "프랑스 파리 배경",
+      "date": "2026-05-23",
+      "length": "19분 35초",
+      "tag": "장편 단편 · AI 제작",
+      "signal": "5월 공개, 12/28 큐레이션에 신규 등록. 제작자 공식 영상에서 전체 생성형 AI 제작 명시.",
+      "source": "https://www.youtube.com/watch?v=jQdu9nNahJ8",
+      "notes": "외계 침공을 겪은 2106년 파리에서 잃어버린 형제를 발견하는 SF 공포. Kévin Mendiboure 각본·감독, Higgsfield Cinema Studio/Seedance 2, Premiere/Topaz.",
+      "study": "미션이나 배경보다 형제 재회의 감정이 긴장에 어떤 의미를 덧붙이는지 장편형 에피소드 구조 연구.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=jQdu9nNahJ8"
+        ],
+        [
+          "제작 노트",
+          "https://latentmatinee.com/films/catacombes/"
+        ]
+      ],
+      "access": "공식 YouTube 제목·제작자·길이·공개 플레이어 상태 OK 확인. 실제 전편 재생·무료 범위·최대 화질은 미검증, 감점·정량 평가 보류.",
+      "feature": false,
+      "yt": "jQdu9nNahJ8"
+    }
+  ],
+  "cover_manifest": [
+    {
+      "id": 1,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 2,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 3,
+      "image_source": "https://i.ytimg.com/vi/YxdXCVLkLKk/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/03-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 24030,
+          "gitsha": "b1fe0f74cd53c35273f422270eb70d41172153fd"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/03-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 82714,
+          "gitsha": "3551edb9158a23bb07c3dbf8f8d2c598c6f5ad13"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image_source": "https://i.ytimg.com/vi/51tomKplZ2E/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/04-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 36604,
+          "gitsha": "fb125b780bfc8fd72c1c860f34c48432d2e16d6d"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/04-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 123336,
+          "gitsha": "744d96b2b06d662610b64e3f92c005e7eae734fb"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image_source": "https://i.ytimg.com/vi/6UAdq60ZaMg/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/05-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 20724,
+          "gitsha": "ccc735a030d90e234ede5583b431ea01f13e0605"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/05-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 74874,
+          "gitsha": "3c9ef7e825073140f5ae872a5186c4eb36405df5"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image_source": "https://i.ytimg.com/vi/7klLfZIZ134/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/06-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 11846,
+          "gitsha": "e0691234ce3eb50905d01cf71493f3d7b038fc5d"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/06-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 45516,
+          "gitsha": "3e6954f7bce55dc6ac3f6441f0950f9700ecae3f"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image_source": "https://i.ytimg.com/vi/sg2LfFzxRB8/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/07-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 15640,
+          "gitsha": "79e8a09adac8ec8c852db2d21be714a3b0236fc2"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/07-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 43624,
+          "gitsha": "b670a0dc2b23f513f40b8b58c4e8fc81ebf05a36"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 9,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 10,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 11,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 12,
+      "image_source": "https://i.ytimg.com/vi/q6dMyc7jfoM/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/12-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 10532,
+          "gitsha": "0319ac94dc076366d5d5854372396d1a89b35f7e"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/12-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 30624,
+          "gitsha": "11bbbd4bc28ae563cb55827c4350138c22a2ac18"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "image_source": "https://i.ytimg.com/vi/WNbVN4gjLOg/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/13-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12334,
+          "gitsha": "ad4259ab795bcd417a2a8cd3df93b25e2f9bb6d5"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/13-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 42970,
+          "gitsha": "85272203a9e7cfed83e56c0c29b69fed11f84f58"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "image_source": "https://i.ytimg.com/vi/lMGjr5EVCO8/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/14-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 27278,
+          "gitsha": "81691f88e5cfe88a2147d2fc149658a964f635f6"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/14-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 91380,
+          "gitsha": "608fabb4befc0232cebc498b925373398e7a3df6"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "image_source": "https://i.ytimg.com/vi/llvZGQSTOOk/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/15-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 11344,
+          "gitsha": "367b9a1c7d0c64cf486e29cf0c93bb605104dc22"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/15-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 34090,
+          "gitsha": "a0de5ba8c7e2d87e6bd201b4757fd3e7d5666d82"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "image_source": "https://i.ytimg.com/vi/VXgIZjfZUbw/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/16-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 29368,
+          "gitsha": "4db0c4ab7a991a75eddd73bf05ec1407ca568be8"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/16-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 92360,
+          "gitsha": "3ea93d31062a1f30fc81075bb2b3500b449cb82e"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "image_source": "https://i.ytimg.com/vi/dEMbFGbITvQ/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/17-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 4620,
+          "gitsha": "fa6d53062d12008b5467da74bdc2f31f092b503a"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/17-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 15828,
+          "gitsha": "af7bca54a8e75254626b4f1d63f0df6e4cf4c256"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "image_source": "https://i.ytimg.com/vi/8tLProEe4J4/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/18-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 17346,
+          "gitsha": "5f64f3df1f4bf3d5625ce6d1b938c1c0ca3bae45"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/18-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 57224,
+          "gitsha": "3664fed486ab8b143f5d391ee8d984350e64d65e"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "image_source": "https://i.ytimg.com/vi/DMlWrLLCuDM/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/19-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 7466,
+          "gitsha": "154a756d5942263cd200ccc30f3d1ccc84a85ca0"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/19-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 22126,
+          "gitsha": "189b704307b48a28c23a838bc68f48207f643833"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "image_source": "https://i.ytimg.com/vi/jQdu9nNahJ8/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-29/20-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 22942,
+          "gitsha": "a359abc5bad97581af055fb4904afcc736d98b60"
+        },
+        {
+          "path": "assets/video-covers/2026-12-29/20-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 109262,
+          "gitsha": "6771f45f35e22c54e2ee3facc0b42fcde0e7d5d4"
+        }
+      ]
+    }
+  ]
+}
