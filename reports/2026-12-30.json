@@ -1,0 +1,833 @@
+{
+  "date": "2026-12-30",
+  "status": "published",
+  "summary": "인기: 중국 애니메이션과 SNS 성장 사례, 한국 신규 AI 연재. 연구: THE COST의 실과 감정, 서울이 잠긴 날의 대사와 인물 관계, SHADOW의 대화 훅.",
+  "period": "2026-12-23~29 KST 중심 · OpenMicroDrama 12/21~28 · Gary 12/28~29 · 12/30 확인",
+  "collected_at": "2026-12-30 07:00 KST",
+  "coverage_note": "인기 10개·완성도 10개. 공개 페이지·차트·제작자 설명으로 작품과 ID 확인. 전체 SNS 실시간 순위가 아닌 플랫폼별 관측이며, 중국/X 원문 재생 제한과 YouTube 전편 미검증은 개별 표기. 직접 전편 감상이나 해상도 확인 전에는 연출 점수를 매기지 않음. 연구 트랙의 이전 공개작은 12/28 아카이브 신규 편입으로 표시. Monid 미연동.",
+  "monid": "not_connected",
+  "exercise": "오늘 실험: 하나의 물건(예: 열쇠나 우산)이 두 사람 사이를 이동하는 45초 대화 장면을 6컷으로 설계. 소품의 위치·손 방향·인물의 시선과 표정 상태를 미리 정하고, THE COST 제작 노트처럼 컷별 접촉 위치를 고정. 처음과 마지막 대사보다 반응을 비교해 두 테이크 중 자연스러운 쪽을 선택.",
+  "tracks": [
+    {
+      "track": "trend",
+      "title": "琴吹䌷 新宿决战打宿傩 · 완결편",
+      "creator": "Mo_n1 / Mo.n",
+      "region": "중국",
+      "date": "12/26까지 차트 진입",
+      "length": "미확인",
+      "tag": "Bilibili +19.9만",
+      "signal": "Gary 12/28 253.1만 → 12/29 273만, 약 19.9만 누적 증가(반올림). 12/26 최초 차트 진입 별도 확인. Douyin은 12만 좋아요로 별개.",
+      "source": "https://lab.ytdeepsea.com/radar/2026-12-29/",
+      "notes": "케이온과 주술회전 인물을 교차시킨 비공식 AI 팬 애니메이션. Douyin 설명에 Kling 제작 표기.",
+      "study": "서로 다른 캐릭터 디자인을 같은 장면에 놓을 때 시선·동선·화면 방향을 어떻게 정리하는지 비교할 후보.",
+      "links": [
+        [
+          "Bilibili 원문",
+          "https://www.bilibili.com/video/BV1bRSWz4Ezo/"
+        ],
+        [
+          "Douyin 원문",
+          "https://www.douyin.com/video/7722728851410849065"
+        ],
+        [
+          "Douyin 단독 플레이어",
+          "https://open.douyin.com/player/video?vid=7722728851410849065&autoplay=0"
+        ],
+        [
+          "전일 집계",
+          "https://lab.ytdeepsea.com/radar/2026-12-28/"
+        ],
+        [
+          "차트 근거",
+          "https://www.yaobufei.com/radar/item.php?id=2000489177&kind=video&platform=bilibili"
+        ]
+      ],
+      "access": "원문 직접 재생 미확인. 무료 범위·해상도·탄막 제거 미확인으로 접근성 평가 보류.",
+      "feature": true
+    },
+    {
+      "track": "trend",
+      "title": "做题王被困在了那年苦夏 · 그해 여름에 갇힌 문제 풀이왕",
+      "creator": "暴风城老鼠",
+      "region": "중국",
+      "date": "12/26",
+      "length": "미확인",
+      "tag": "B站 최고 8위",
+      "signal": "Bilibili 원문 검색 기록: 12/26 게시, 최고 8위·184.1만 조회. Gary 12/29 182.8만과 구분. 12/27 추적 91.53만 기록.",
+      "source": "https://www.bilibili.com/video/BV1NpSGzSENj/",
+      "notes": "학교와 청춘의 문제 풀이 밈을 애니메이션 서사로 옮긴 Kling AI 공모전 사례.",
+      "study": "학습 문제를 인물의 갈등으로 바꾸는 아이디어, 연출이 실제로 어떻게 되었는지 시청 시 확인. 팬 소재 사용 권리 별도.",
+      "links": [
+        [
+          "Bilibili 원문",
+          "https://www.bilibili.com/video/BV1NpSGzSENj/"
+        ],
+        [
+          "12/27 차트",
+          "https://www.yaobufei.com/radar/item.php?id=2000497451&kind=video&platform=bilibili"
+        ],
+        [
+          "Gary 12/29",
+          "https://lab.ytdeepsea.com/radar/2026-12-29/"
+        ]
+      ],
+      "access": "원문 직접 재생 미확인. 무료 범위·해상도·탄막 제거 미확인으로 접근성 평가 보류.",
+      "feature": false,
+      "image": "https://i1.hdslb.com/bfs/archive/a6c6fd878419d9f468c24edb851c71aaa70bc239.jpg@672w_378h_1c.webp",
+      "image_verified": true,
+      "cover": "Gary 12/29 해당 작품 카드의 공식 Bilibili CDN 정지 이미지"
+    },
+    {
+      "track": "trend",
+      "title": "快把我抓走 · 제발 나를 데려가",
+      "creator": "百梦",
+      "region": "중국",
+      "date": "12/29 집계(공개일 미확인)",
+      "length": "미확인",
+      "tag": "Douyin 좋아요 47.3만",
+      "signal": "Gary 12/29 06:28 중국시간 판에서 47.3만 좋아요 관측. 신규 선정 소재이며 24h 증가 아님.",
+      "source": "https://lab.ytdeepsea.com/radar/2026-12-29/",
+      "notes": "연수 설화의 괴물이 마을 사람들과 뜻밖의 관계를 맺는 반전 애니메이션. 게시물 인용 설명은 即梦·Kling 4.5 Preview를 명시.",
+      "study": "공포의 기대를 관계 코미디로 뒤집는 대사와 인물별 반응을 확인할 후보.",
+      "links": [
+        [
+          "Douyin 원문",
+          "https://www.douyin.com/video/7723248100755787058"
+        ],
+        [
+          "Douyin 단독 플레이어",
+          "https://open.douyin.com/player/video?vid=7723248100755787058&autoplay=0"
+        ]
+      ],
+      "access": "원문 직접 재생 미확인. 무료 범위·해상도·탄막 제거 미확인으로 접근성 평가 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "假如你成了古偶剧里被连累的九族 · 사극 주인공 때문에 곤란해진 가족",
+      "creator": "古事新谈ovo",
+      "region": "중국",
+      "date": "12/27",
+      "length": "미확인",
+      "tag": "Bilibili 218.3만",
+      "signal": "Gary 12/29 누적 218.3만 조회. Bilibili 인기 페이지 동일 제목·제작자 확인, Feigua 공개 차트 12/27 20:38 표기.",
+      "source": "https://www.bilibili.com/v/popular",
+      "notes": "사극 중심 인물 대신 사건에 휘말리는 가족을 내세운 AI 코미디. 모델 미공개.",
+      "study": "주인공의 행동을 주변 인물이 어떻게 다르게 해석하는지, 같은 설정의 관찰자 전환을 연구.",
+      "links": [
+        [
+          "Bilibili 원문",
+          "https://www.bilibili.com/video/BV13X2EzkEmn/"
+        ],
+        [
+          "추적 근거",
+          "https://lab.ytdeepsea.com/radar/2026-12-29/"
+        ],
+        [
+          "Feigua 일간 차트",
+          "https://bz.feigua.cn/ranking/DailyHotVideoV2/20261228/1/0.html"
+        ]
+      ],
+      "access": "원문 직접 재생 미확인. 무료 범위·해상도·탄막 제거 미확인으로 접근성 평가 보류.",
+      "feature": false,
+      "image": "https://i1.hdslb.com/bfs/archive/9a65655235b967cbd167d14842dcad25b0facf7d.jpg@672w_378h_1c.webp",
+      "image_verified": true,
+      "cover": "Gary 12/29 해당 작품 카드의 공식 Bilibili CDN 정지 이미지"
+    },
+    {
+      "track": "trend",
+      "title": "语文老师VS体育老师 · 국어 선생님 vs 체육 선생님",
+      "creator": "零岁AIGC",
+      "region": "중국",
+      "date": "12/28 이전 공개",
+      "length": "미확인",
+      "tag": "좋아요 +3.1만",
+      "signal": "Gary 12/28 12.6만 → 12/29 15.7만 Douyin 좋아요(약 +3.1만). 조회수와 다름.",
+      "source": "https://lab.ytdeepsea.com/radar/2026-12-29/",
+      "notes": "수업 시간 확보라는 일상 갈등에 능력 배틀을 결합한 AI 학원물. 도구 미공개.",
+      "study": "반복되는 장소와 구체적인 갈등으로 학과별 에피소드를 확장하는 형식 연구.",
+      "links": [
+        [
+          "Douyin 원문",
+          "https://www.douyin.com/video/7723185882269879561"
+        ],
+        [
+          "Douyin 단독 플레이어",
+          "https://open.douyin.com/player/video?vid=7723185882269879561&autoplay=0"
+        ],
+        [
+          "12/28 집계",
+          "https://lab.ytdeepsea.com/radar/2026-12-28/"
+        ]
+      ],
+      "access": "원문 직접 재생 미확인. 무료 범위·해상도·탄막 제거 미확인으로 접근성 평가 보류.",
+      "feature": false
+    },
+    {
+      "track": "trend",
+      "title": "My New Family Completely Changed Me… But They Hid a Huge Secret",
+      "creator": "FablePop",
+      "region": "해외·지역 미확인",
+      "date": "10/02",
+      "length": "40:12",
+      "tag": "주간 +69.7만",
+      "signal": "OpenMicroDrama 12/21~28 AI YouTube 추적 표본 +69.7만, 12/30 확인 YouTube 누적 10,371,850. 오래된 작품이지만 새 주간 성장 근거.",
+      "source": "https://openmicrodrama.com/ai-dramas",
+      "notes": "새 가족에 합류하며 삶이 변한 인물이 과거 관계와 다시 마주하는 창작 드라마. 추적 사이트 AI 분류, 모델 미공개.",
+      "study": "주인공의 이전/이후 상태 사이 장면별 변화가 장편에서 어떻게 누적되는지 확인.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=zViG3A8YHZo"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "zViG3A8YHZo"
+    },
+    {
+      "track": "trend",
+      "title": "Broly vs Perfect Cell",
+      "creator": "LemART",
+      "region": "해외·지역 미확인",
+      "date": "12/22 KST",
+      "length": "6:34",
+      "tag": "YouTube 121.7만",
+      "signal": "Gary 12/29 누적 118.7만, 12/30 원문 1,216,819. 약 3만 추가 관측(집계시간 차이, 엄밀 24h 아님).",
+      "source": "https://lab.ytdeepsea.com/radar/2026-12-29/",
+      "notes": "드래곤볼 비공식 팬 창작. 감독이 Kling 4.5 Preview로 여러 테이크를 생성한 뒤 직접 편집·색보정·합성을 진행했다고 설명.",
+      "study": "테이크 선별과 컷 간 액션 방향, 수동 색보정·연속성의 역할을 제작 기록과 비교.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=I_Yf-epAa8w"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": true,
+      "yt": "I_Yf-epAa8w"
+    },
+    {
+      "track": "trend",
+      "title": "계향충만 戒香充滿 · EP.04",
+      "creator": "VOID.",
+      "region": "한국",
+      "date": "12/29",
+      "length": "5:49",
+      "tag": "신규 4.5만",
+      "signal": "12/30 원문 누적 45,262회. 12/29 새 회차, 24h 변화량 미확보.",
+      "source": "https://genwave.tv/en/video/41016b1a-046f-49e7-81a3-55c011fd2f6f",
+      "notes": "1994년을 배경으로 한 관계 중심의 AI 연재 픽션. 제작자 AI 명시, 모델 미공개.",
+      "study": "인물 간 거리와 말하지 못한 감정이 다음 회차의 기대를 만드는 방법을 확인.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=GorgzzXGFY0"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "GorgzzXGFY0"
+    },
+    {
+      "track": "trend",
+      "title": "THE NIGHT WE NEVER FINISHED · Christmas Special Part 2",
+      "creator": "House of Her",
+      "region": "해외·지역 미확인",
+      "date": "12/25 KST",
+      "length": "18:27",
+      "tag": "신규 11.4만",
+      "signal": "12/30 YouTube 누적 114,361회. OpenMicroDrama 12/28 표본에도 등재. 신규 공개 누적이지 순위 비교 아님.",
+      "source": "https://openmicrodrama.com/ai-dramas",
+      "notes": "오리지널 AI GL 시리즈의 크리스마스 특별편. 제작 채널은 매주 연재 및 회원용 무편집 버전을 안내.",
+      "study": "단일 사건보다 관계의 진행과 특별편을 통해 팬층을 유지하는 방식 연구.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=V5WyxUTWX58"
+        ]
+      ],
+      "access": "YouTube 공개판 메타데이터 OK. 제작자 Patreon 무편집·선공개 별도 유료 안내. 공개판 전체 영상 재생 미검증, 무편집판 제한으로 추천 -20.",
+      "feature": false,
+      "yt": "V5WyxUTWX58"
+    },
+    {
+      "track": "trend",
+      "title": "Zhang Fei, a Mosquito, and the Sneeze at the Bridge · 장비와 모기",
+      "creator": "@xiaomovps",
+      "region": "지역 미확인",
+      "date": "12/24",
+      "length": "45초",
+      "tag": "X 누적 24.7K",
+      "signal": "EvalCases 12/29 관측 24,675회. 12/24 추가, 독립 X 관측치; 전세계 순위 아님.",
+      "source": "https://www.evalcases.com/cases/zhang-fei-mosquito-sneeze-bridge-kling-4-5",
+      "notes": "장판교의 장비와 모기를 소재로 한 14컷 코미디, Kling 4.5 Preview.",
+      "study": "웅장한 역사 장면에 소소한 불편함을 끼워 넣는 반전과 45초 컷 분배 확인.",
+      "links": [
+        [
+          "X 원문",
+          "https://x.com/xiaomovps/status/2135920909987000554"
+        ],
+        [
+          "EvalCases",
+          "https://www.evalcases.com/cases/zhang-fei-mosquito-sneeze-bridge-kling-4-5"
+        ]
+      ],
+      "access": "원문 직접 재생 미확인. 무료 범위·해상도·탄막 제거 미확인으로 접근성 평가 보류.",
+      "feature": false
+    },
+    {
+      "track": "quality",
+      "title": "THE COST",
+      "creator": "Mohammed H. Solan",
+      "region": "지역 미확인",
+      "date": "12/25",
+      "length": "약 7분",
+      "tag": "제작 노트 공개",
+      "signal": "12/28 Latent Matinee 신규 등록. 감독 제작 노트에서 Seedance 2.5·3D 프리비즈 공정 공개.",
+      "source": "https://latentmatinee.com/films/the-cost-mohammed-solan/",
+      "notes": "부모 사이를 오가는 뜨개 인형 소년에게서 실이 풀려 나가는 은유적 가족 이야기.",
+      "study": "문 방향과 실 위치를 고정하는 3D 프리비즈, 물체와 감정의 대응 관계를 비교. 제작 노트로 실패 사례까지 연구 가능.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=IyonFugqPfM"
+        ],
+        [
+          "감독 제작 노트",
+          "https://higgsfield.ai/@mohammed_solan/blogs/making-the-cost-how-we-built-a-knitted-short-film-with-seedance-and-3d-previs"
+        ]
+      ],
+      "access": "Latent Matinee에 공개 영화 및 감독 노트 연결 확인. YouTube 직접 요청 LOGIN_REQUIRED; 재생·해상도·무료 여부 평가 보류.",
+      "feature": true,
+      "yt": "IyonFugqPfM"
+    },
+    {
+      "track": "quality",
+      "title": "서울이 잠긴 날 · 7화 손님 말고 윤채아",
+      "creator": "오리배극장",
+      "region": "한국",
+      "date": "12/29",
+      "length": "4:29",
+      "tag": "신규 연재",
+      "signal": "YouTube 원문 12/29 게시·AI 제작 명시. 12/30 기준 누적 173회로 흥행 순위 아님.",
+      "source": "https://genwave.tv/en/video/f36e7491-357b-4bb9-933f-bd78cb274249",
+      "notes": "재난 상황에서 수배자가 된 배우와 오리배에 함께 있는 동수의 관계를 다룬 연재물.",
+      "study": "외부의 위험과 사적인 호칭의 변화를 한 장면에 놓는 관계 드라마 연구. 한국어·영어 자막 표기.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=GYQunj04SPI"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": true,
+      "yt": "GYQunj04SPI"
+    },
+    {
+      "track": "quality",
+      "title": "SHADOW · Episode 01",
+      "creator": "Rstart Key Studio",
+      "region": "지역 미확인",
+      "date": "12/29",
+      "length": "1:55",
+      "tag": "오리지널 파일럿",
+      "signal": "Genwave의 직접 등록 영상 페이지에서 AI 애니 프로젝트·일본어 연기·영어 자막 명시.",
+      "source": "https://genwave.tv/en/video/15ddbc82-2b4c-434d-9823-62835e910c8a",
+      "notes": "비 오는 도쿄 식당, 오래된 지인과 재회하는 미스터리.",
+      "study": "짧은 질문 하나가 숨어 있는 외부 인물을 드러내는 구조. 두 사람의 시선·공간 방향·대사 간격을 분석할 후보.",
+      "links": [
+        [
+          "Genwave 공개 원문",
+          "https://genwave.tv/en/video/15ddbc82-2b4c-434d-9823-62835e910c8a"
+        ]
+      ],
+      "access": "공개 작품 상세·설명 확인. 전편 재생·무료 범위·해상도 미확인. 검증된 허용 이미지 호스트 없음.",
+      "feature": false
+    },
+    {
+      "track": "quality",
+      "title": "야월록 : 밤의 추적자 · EP.08 전쟁의 서막",
+      "creator": "MAVEN스튜디오",
+      "region": "한국",
+      "date": "12/29",
+      "length": "10:18",
+      "tag": "신규 시대극",
+      "signal": "12/29 원문 설명 오리지널 AI 조선 다크판타지, 12/30 5,570회 누적.",
+      "source": "https://genwave.tv/en/video/6c79a8af-591a-49eb-b0a8-08b914a02c53",
+      "notes": "주인공의 선택과 여러 진영의 신념이 충돌하는 연재 판타지.",
+      "study": "장기 시리즈의 복식·인물 배치·서로 다른 목표 연결을 확인.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=96CRHINSGxI"
+        ]
+      ],
+      "access": "YouTube 원문 메타데이터 OK. 제목 4K 표기, 실제 해상도·전편 재생 미확인. 감점 여부 보류.",
+      "feature": false,
+      "yt": "96CRHINSGxI"
+    },
+    {
+      "track": "quality",
+      "title": "그림자 여단 · 3화",
+      "creator": "콜사인 알파",
+      "region": "한국",
+      "date": "12/29",
+      "length": "8:50",
+      "tag": "오리지널 액션 드라마",
+      "signal": "원문 제작자 AI 픽션 명시, 12/29 신규 회차·12/30 누적 2,477회.",
+      "source": "https://genwave.tv/en/video/466c0a24-4fd4-4beb-8f67-89d7ff2c55b9",
+      "notes": "총리 경호 임무를 둘러싼 배신과 다음 회차로 이어지는 미스터리.",
+      "study": "대사를 통해 실제 행동의 동기를 전환하고 다음 회차의 궁금증을 남기는 방식 연구.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=R-yW7j1xO3s"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "R-yW7j1xO3s"
+    },
+    {
+      "track": "quality",
+      "title": "Infinite Frames · 無限幀率",
+      "creator": "Junie Lau",
+      "region": "지역 미확인",
+      "date": "02/14",
+      "length": "6:38",
+      "tag": "연출 연구 아카이브",
+      "signal": "12/28 Latent Matinee 신규 편입된 2026년 작품. 공식 영상에서 Nami Story 사용 명시.",
+      "source": "https://latentmatinee.com/films/infinite-frames/",
+      "notes": "고양이를 따라 서로 다른 세계의 자신을 만나며 변화하는 열일곱 살 인물의 이야기.",
+      "study": "배경이 계속 바뀌더라도 동일 인물의 감정 목표를 유지하는 구조를 비교.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=ELt1s2p2axk"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "ELt1s2p2axk"
+    },
+    {
+      "track": "quality",
+      "title": "Hercules & Deia · Episode 1",
+      "creator": "AISTLabs",
+      "region": "해외·지역 미확인",
+      "date": "05/29",
+      "length": "11:51",
+      "tag": "파일럿·비하인드",
+      "signal": "12/28 Latent Matinee 신규 등록. 공식 제작자가 Seedance 2.0·Nano Banana·GPT Image 2 및 비하인드 링크 공개.",
+      "source": "https://latentmatinee.com/films/hercules-and-deia/",
+      "notes": "그리스 신화와 현대 액션 코미디를 결합한 시리즈 파일럿.",
+      "study": "인물들 사이 말다툼과 큰 규모의 장면이 교차하는 연구 사례; 공개 비하인드로 제작자 판단 비교.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=Ol8wUM6eOQc"
+        ],
+        [
+          "공식 비하인드",
+          "https://www.youtube.com/watch?v=EdNS8WdDs0w"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "Ol8wUM6eOQc"
+    },
+    {
+      "track": "quality",
+      "title": "KNOCK KNOCK KNOCK",
+      "creator": "Mohammed H. Solan",
+      "region": "지역 미확인",
+      "date": "09/12",
+      "length": "6:45",
+      "tag": "감정 연기 연구",
+      "signal": "12/28 Latent Matinee 신규 등록. 원문은 Higgsfield Cinema Studio로 모든 영상 프레임 제작 명시. 영화제 출품이 수상은 아님.",
+      "source": "https://latentmatinee.com/films/knock-knock-knock-mohammed-solan/",
+      "notes": "지진 잔해에 갇힌 인물이 익숙한 목소리를 듣고 기억을 떠올리는 가족 드라마.",
+      "study": "제한된 장소의 감정 연기와 문자 그대로 보이지 않는 인물을 소리·반응으로 전달하는 연출 확인.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=a-XS4qfyKpM"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "a-XS4qfyKpM"
+    },
+    {
+      "track": "quality",
+      "title": "WINGLESS",
+      "creator": "ICO",
+      "region": "지역 미확인",
+      "date": "12/14",
+      "length": "4:54",
+      "tag": "판타지 단편",
+      "signal": "공식 제목 AI Animated Short Film. 제작자 소개 Cine Prague Best Fantasy Animation, SVAIFF 후보 표기; 수상 주최측 독립 재확인 미완료.",
+      "source": "https://latentmatinee.com/films/wingless-ico/",
+      "notes": "서로 격리된 날개 있는 종족과 없는 종족을 아우르는 작은 친절의 이야기. 시각 모델 미공개.",
+      "study": "하나의 빛·공간의 경계와 정서적 결정이 대사 없이 어떻게 전달되는지 확인할 후보.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=HzHKnGiNq7w"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "HzHKnGiNq7w"
+    },
+    {
+      "track": "quality",
+      "title": "Year of the Donkey · Эшек Жылы",
+      "creator": "Bakytbek Asylbek uulu",
+      "region": "키르기스스탄",
+      "date": "08/28 KST",
+      "length": "10:02(원문 등록)",
+      "tag": "개인 서사·추억",
+      "signal": "12/28 Latent Matinee 신규 등록. 공식 영상에 Higgsfield Cinema Studio와 축제 출품 명시.",
+      "source": "https://latentmatinee.com/films/year-of-the-donkey/",
+      "notes": "실재하지 않는 당나귀의 해에 태어났다는 어린 시절 이야기에서 상상과 기억을 풀어낸다.",
+      "study": "어린 시절의 상상 세계와 현재의 기억을 엮으며 인물 시점 일관성을 유지하는 방법을 비교.",
+      "links": [
+        [
+          "YouTube 원문",
+          "https://www.youtube.com/watch?v=6mv926sDbig"
+        ],
+        [
+          "제작 프로젝트",
+          "https://higgsfield.ai/@transformingpretzel1138/projects/year-of-the-donkey"
+        ]
+      ],
+      "access": "YouTube 원문 제목·제작자·공개 메타데이터 OK. 완결 영상 등록; 전편 재생·실제 해상도 미확인. 접근성 점수 보류.",
+      "feature": false,
+      "yt": "6mv926sDbig"
+    }
+  ],
+  "cover_manifest": [
+    {
+      "id": 1,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 2,
+      "image_source": "https://i1.hdslb.com/bfs/archive/a6c6fd878419d9f468c24edb851c71aaa70bc239.jpg@672w_378h_1c.webp",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/02-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 25560,
+          "gitsha": "b9851922f0fc171cb77be39b4eb74f1a4ed19ebd"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/02-672.webp",
+          "width": 672,
+          "height": 378,
+          "bytes": 45626,
+          "gitsha": "e4bbf9b89765b42eb8051c7794cb50c8ceba602d"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 4,
+      "image_source": "https://i1.hdslb.com/bfs/archive/9a65655235b967cbd167d14842dcad25b0facf7d.jpg@672w_378h_1c.webp",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/04-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 27994,
+          "gitsha": "a78eaa0b472d01aa63bc4eeeb024db9c1614f5d1"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/04-672.webp",
+          "width": 672,
+          "height": 378,
+          "bytes": 49240,
+          "gitsha": "be22b4095282b342531fb1c1e48d1104af02230a"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 6,
+      "image_source": "https://i.ytimg.com/vi/zViG3A8YHZo/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/06-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 20200,
+          "gitsha": "5cd21302338e5bc41a038103e3a38cf478f86c88"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/06-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 68744,
+          "gitsha": "c37c600eaccc1feb4357ee2d937dfbcf2d2e00ca"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image_source": "https://i.ytimg.com/vi/I_Yf-epAa8w/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/07-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 22080,
+          "gitsha": "68429c0eb414f269217e90666e70aaa157779acc"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/07-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 58452,
+          "gitsha": "a5b4d1c04357eb405a8967777d3a3c5ad8e2d8fa"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image_source": "https://i.ytimg.com/vi/GorgzzXGFY0/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/08-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12860,
+          "gitsha": "9f09528768e1d8657128287252bbf1cd8e0b8030"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/08-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 35452,
+          "gitsha": "50beaf79c969350c59eca202d07c6a3a5abbf813"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image_source": "https://i.ytimg.com/vi/V5WyxUTWX58/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/09-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 22758,
+          "gitsha": "06cb72ac28d48c887185a7ab57e4ac78066e179a"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/09-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 70504,
+          "gitsha": "9d49ef8c2e80f2e1b3586149681e5489008c143c"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 11,
+      "image_source": "https://i.ytimg.com/vi/IyonFugqPfM/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/11-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 17814,
+          "gitsha": "9e373ed18a6824335367c8bebdd51bb492040706"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/11-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 84780,
+          "gitsha": "3a0f17c8959a13bf2abaccfa83b5a09315cb7238"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image_source": "https://i.ytimg.com/vi/GYQunj04SPI/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/12-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 26148,
+          "gitsha": "f88f454ac9479f494f563640910adb51b201b10b"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/12-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 88816,
+          "gitsha": "6203537ae38800c2119c99a22fd8c21e3dae08b8"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 14,
+      "image_source": "https://i.ytimg.com/vi/96CRHINSGxI/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/14-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 16614,
+          "gitsha": "67aaef43daf055884085e375407d974626ce5425"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/14-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 63346,
+          "gitsha": "6eff7aa8397c2fce138954278eb85c6c6e1ac60a"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "image_source": "https://i.ytimg.com/vi/R-yW7j1xO3s/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/15-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 28858,
+          "gitsha": "cb95d608c0eb1f6bbb8c76c26b69f434edd178ec"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/15-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 97188,
+          "gitsha": "c07df33b16b844063244d3c759e28c3a6aebac0f"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "image_source": "https://i.ytimg.com/vi/ELt1s2p2axk/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/16-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 38546,
+          "gitsha": "bfdaa74af95dcb380f5896c68efeda7b216f6670"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/16-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 151470,
+          "gitsha": "864e74f9f212410d0eb136c8da3c1753df2f9e67"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "image_source": "https://i.ytimg.com/vi/Ol8wUM6eOQc/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/17-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 13084,
+          "gitsha": "a7ddd190d4e512b02177a8a17e027ace98e3ffa3"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/17-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 43596,
+          "gitsha": "bd185384ee02b26bff79eecaef87b358bd7b0eba"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "image_source": "https://i.ytimg.com/vi/a-XS4qfyKpM/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/18-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 18644,
+          "gitsha": "c8e691ac63b87435310b902b37407d95637d80e7"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/18-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 80550,
+          "gitsha": "f820b4116a12c21da58fcdaf86b6cfc3a3d1169b"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "image_source": "https://i.ytimg.com/vi/HzHKnGiNq7w/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/19-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 14350,
+          "gitsha": "9aed6784912f16d7990765fc6556b4d564bf8308"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/19-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 45436,
+          "gitsha": "cf55cbad111aaa83aca776bc5193374beac84a25"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "image_source": "https://i.ytimg.com/vi/6mv926sDbig/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2026-12-30/20-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 16546,
+          "gitsha": "ec7e00af8afd4f71f6368d934ea307a688deeb8d"
+        },
+        {
+          "path": "assets/video-covers/2026-12-30/20-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 46196,
+          "gitsha": "a9ecc1d0b06e6977dcf2e8ce4b8b9da9579c770e"
+        }
+      ]
+    }
+  ]
+}
