@@ -1,0 +1,963 @@
+{
+  "date": "2027-01-01",
+  "status": "published",
+  "summary": "인물의 표정이 달라지기 직전, 얼마나 기다려야 할까? 〈여우 팀장님〉 1·7화의 대화와 〈DAY 1000〉의 일상을 비교하고, 〈단테의 신곡〉의 593숏이 만들어진 과정을 살펴본다.",
+  "period": "2026.12.25~31 KST · 최근 24시간과 7일 보도, OpenMicroDrama 12/21~28 별도 표본. 날짜는 영상 공개 시각 기준, 예외는 카드에 표시.",
+  "collected_at": "2027-01-01 06:59 KST",
+  "coverage_note": "화제작 10편과 연출 연구 10편. 한국어·중국어·영어·일본어 보도 및 Google 뉴스에서 장편·팬 영화·AI 시리즈를 별도 검색해 Daily Design 12/30판, EvalCases, OpenMicroDrama와 대조했다. 귀멸의 칼날 삭제 후속 보도는 같은 사건이라 제외했다. 홍궈 열도는 재생 증가량이 아니며 최신 일간 표본 일부는 확인하지 못했다. 새 장편의 제작 수치는 제작자 발표로, 독립 보도 두 곳이 확인되지 않은 비용은 검증값이 아니다. 순서는 편집 추천으로 실시간 순위가 아니다. YouTube 누적치는 1/1 06:57~06:59 KST 공개 페이지 관측, X는 원문 접근 제한으로 출처별 집계 사용. 직접 감상 평점 없이 공개 설명과 제작 자료를 바탕으로 관찰 질문을 구성했다.",
+  "monid": "not_connected",
+  "exercise": "오늘의 20초 실험 · 같은 인물 두 명과 같은 대사로 두 버전을 편집한다. A는 질문 직후 바로 답하고, B는 답하기 전 0.8초 동안 상대의 얼굴을 보여준다. 전체 길이는 마지막 컷에서 맞춘다. 두 버전을 순서를 바꿔 보여준 뒤 “어느 쪽이 뭔가 숨기는 것 같았나?”와 그 단서 하나를 물어본다.",
+  "tracks": [
+    {
+      "track": "trend",
+      "title": "토르와 로키의 재회 · Valhalla",
+      "creator": "timeory",
+      "region": "영어권 채널",
+      "date": "2026.12.26 02:00 KST",
+      "length": "3분 37초",
+      "tag": "YouTube 누적 1,055만",
+      "source": "https://studios.greatcreations.art/daily-design/reports/2026-12-30/hottest.html",
+      "feature": true,
+      "signal": "Daily Design 미국 12/30판 10,174,094회 → 1/1 KST 원본 누적 10,554,665회. 두 값의 차이는 380,571회다. 수집 시차가 있어 하루 증가량으로 보지 않는다.",
+      "notes": "발할라에서 만난 형제. 스스로 실패했다고 믿는 토르에게 로키가 과거의 선택을 다르게 설명한다. 제작자가 밝힌 마블 비공식 AI 팬 장면으로, 영화 예고편이 아니다. 사용 모델은 확인되지 않았다.",
+      "study": "토르가 이미 아는 사실과 로키가 새로 알려주는 사실을 나눠 적자. 같은 사건의 의미가 바뀔 때 대사를 듣는 얼굴을 몇 초 보여주는지 재면, 설명이 긴 장면에서도 어느 쪽이 주인공인지 보인다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=8oxekrSRzWc"
+        ],
+        [
+          "Daily Design",
+          "https://studios.greatcreations.art/daily-design/reports/2026-12-30/hottest.html"
+        ],
+        [
+          "채널 집계",
+          "https://trytools.cloud/reel-signal/channel/UCSfoU2V_ECZEqnuNjSZwkTw"
+        ],
+        [
+          "국내 반응",
+          "https://m.inven.co.kr/board/webzine/2097/2767929"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "8oxekrSRzWc"
+    },
+    {
+      "track": "trend",
+      "title": "FAIRY TALES · 네 편의 어두운 동화",
+      "creator": "Higgsfield AI",
+      "region": "해외",
+      "date": "2026.12.31 04:09 KST",
+      "length": "53분 58초",
+      "tag": "장편 제작 · 53분 58초",
+      "source": "https://www.youtube.com/watch?v=HkTPwAtEvs0",
+      "feature": true,
+      "signal": "YouTube 누적 53,063회. X 게시 시각 12/31 05:33 KST, 이날 11:55 KST KARASUKAMI 관측은 게시물 노출 46,684회·좋아요 641·북마크 279. 영상 재생과 합산하지 않았다.",
+      "notes": "빨간 모자, 백설공주, 헨젤과 그레텔, 호두까기 인형을 묶은 앤솔러지. 공식 설명은 Anime Studio·Kling 4.5·Claude Opus 5.6을 명시한다. 8명·3일·약 6만 달러는 제작사 발표를 인용한 보도이며 비용 범위는 검증되지 않았다.",
+      "study": "각 이야기 첫 15초에서 장소·주인공·위험이 처음 드러나는 순서를 적어 보자. 같은 그림체를 유지하면서 새 이야기의 시작임을 알리는 단서를 찾는 편이 전체 제작비 비교보다 유용하다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=HkTPwAtEvs0"
+        ],
+        [
+          "X",
+          "https://x.com/higgsfield_ai/status/2138372924419826000"
+        ],
+        [
+          "제작 보도",
+          "https://karasukami.com/en/news/higgsfield-claude-opus-56-anime-studio-53-minute-fairy-tales/"
+        ],
+        [
+          "출시 기록",
+          "https://feedmedata.ai/videos/watch/HkTPwAtEvs0"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류. X는 원문을 직접 열지 못했다.",
+      "yt": "HkTPwAtEvs0"
+    },
+    {
+      "track": "trend",
+      "title": "나 혼자만 레벨업 · 성진우 vs 토마스",
+      "creator": "Sir Grin",
+      "region": "일본어 음성·영어 자막",
+      "date": "2026.12.28 14:00 KST",
+      "length": "5분 02초",
+      "tag": "YouTube 누적 203만",
+      "source": "https://studios.greatcreations.art/daily-design/reports/2026-12-30/hottest.html",
+      "feature": false,
+      "signal": "Daily Design 12/30판 1,644,047회 → 원본 누적 2,038,316회. 관측값 차이 394,269회는 고정 24시간 증가량이 아니다.",
+      "notes": "원작 만화의 대결을 각색한 비공식 AI 보조 팬 애니메이션. 설명란에 Higgsfield 프로모션 링크가 있지만 실제 생성 모델이 무엇인지는 특정하지 않았다.",
+      "study": "두 인물의 첫 위치를 표시한 뒤 공방마다 우세한 쪽과 화면 속 좌우 방향을 기록하자. 이펙트를 빼도 누가 밀리고 있는지 알 수 있는 구도를 찾는 연습이다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=tKXetphAjuk"
+        ],
+        [
+          "Daily Design",
+          "https://studios.greatcreations.art/daily-design/reports/2026-12-30/hottest.html"
+        ],
+        [
+          "Genwave",
+          "https://genwave.tv/en/video/3d2a2861-8aad-4848-b271-5a678b041a4d"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "tKXetphAjuk"
+    },
+    {
+      "track": "trend",
+      "title": "Less Mean, More Light · 말의 무게",
+      "creator": "星星AI / @XinWEN2001",
+      "region": "중국어권",
+      "date": "2026.12.25 21:52 KST",
+      "length": "약 45초",
+      "tag": "X 작품 약 12만 노출",
+      "source": "https://karasukami.com/en/news/xinwen2001-midjourney-kling-45-preview-3x3-storyboard-45s-anime/",
+      "feature": false,
+      "signal": "KARASUKAMI의 12/28 자정 무렵 KST 기록: 원작 게시물 약 12만 노출, 제작기 게시물 27만 이상 노출·북마크 3,619개. 제작기 반응을 작품 조회에 더하지 않았다. 시각은 X ID 기준.",
+      "notes": "상처가 되는 말을 붉은 돌의 무게로 바꾼 단편. 제작기에는 Midjourney로 정한 인물과 아홉 장의 스토리보드를 한 이미지에 배열해 Kling 4.5 Preview에 전달한 방식이 나온다.",
+      "study": "3×3 보드에서 인물의 자세와 카메라 위치를 서로 다른 색으로 표시해 보자. 감정이 풀리는 순간을 얼굴 변화로 전달할지, 색온도 변화로 전달할지 나눠 볼 수 있다.",
+      "links": [
+        [
+          "X 본편",
+          "https://x.com/XinWEN2001/status/2136444926254563384"
+        ],
+        [
+          "X 제작기",
+          "https://x.com/XinWEN2001/status/2136802299020472450"
+        ],
+        [
+          "X 자료",
+          "https://x.com/XinWEN2001/status/2136654527680192800"
+        ],
+        [
+          "제작 분석",
+          "https://karasukami.com/en/news/xinwen2001-midjourney-kling-45-preview-3x3-storyboard-45s-anime/"
+        ],
+        [
+          "작품 정보",
+          "https://amusehall.com/videos/x-less-mean-more-light/"
+        ],
+        [
+          "한국어 해설",
+          "https://cutcostai.com/guides/viral-45-second-animation"
+        ]
+      ],
+      "access": "공개 자료에서 원 게시물 ID를 대조했으나 X 직접 접근 제한으로 재생·화질·무료 범위 미확인. 보정 보류."
+    },
+    {
+      "track": "trend",
+      "title": "사스케의 꿈 · 전투와 가족",
+      "creator": "@trunghieu151097",
+      "region": "지역 미확인",
+      "date": "2026.12.30 15:15 KST",
+      "length": "길이 미확인",
+      "tag": "X 약 88.9만 노출",
+      "source": "https://www.evalcases.com/cases/sasuke-dreams-of-his-absent-wife",
+      "feature": false,
+      "signal": "EvalCases 12/30 등록, 1/1 열람 시 X 약 88.93만 노출·좋아요 약 1.11만·북마크 약 3,800개. 누적 관측이며 영상 재생·완주 수가 아니다. 게시 시각은 X ID 기준.",
+      "notes": "EvalCases가 소개한 나루토 비공식 팬 창작. 전투 중인 인물과 꿈속에서 아이를 안은 인물을 대비하는 설정이다. 도구는 Kling 4.5 Preview로 기재됐다. 제목은 내용에 따른 번역이다.",
+      "study": "전투 자세와 포옹 자세에서 손과 어깨가 어떻게 달라지는지 비교하자. 꿈으로 넘어가는 경계를 명시하는 컷 없이도 감정이 달라졌음을 읽을 수 있을까?",
+      "links": [
+        [
+          "X",
+          "https://x.com/trunghieu151097/status/2138157052702949421"
+        ],
+        [
+          "EvalCases",
+          "https://www.evalcases.com/cases/sasuke-dreams-of-his-absent-wife"
+        ]
+      ],
+      "access": "공개 자료에서 원 게시물 ID를 대조했으나 X 직접 접근 제한으로 재생·화질·무료 범위 미확인. 보정 보류."
+    },
+    {
+      "track": "trend",
+      "title": "Gogeta vs Beerus · Beyond the Gods",
+      "creator": "AFTERFRAME",
+      "region": "일본어 음성·영어 자막",
+      "date": "2026.12.30 01:18 KST",
+      "length": "6분 37초",
+      "tag": "YouTube 누적 36.7만",
+      "source": "https://studios.greatcreations.art/daily-design/reports/2026-12-30/hottest.html",
+      "feature": false,
+      "signal": "Daily Design 12/30판 300,333회 → 원본 누적 367,313회. 두 관측값의 차이는 66,980회이며 정확한 일간 증가량은 아니다.",
+      "notes": "가벼운 대련에서 시작해 상대의 변신으로 목표가 바뀌는 드래곤볼 비공식 AI 팬 애니메이션. 제작자 표기는 1080p이며 모델은 명시되지 않았다.",
+      "study": "대련이 위기로 바뀌는 순간을 정지해 보자. 변신을 보여주는 컷과 이를 바라보는 컷 중 어느 쪽에서 인물의 목표가 바뀌는지 구분한다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=NdUujcLNios"
+        ],
+        [
+          "Daily Design",
+          "https://studios.greatcreations.art/daily-design/reports/2026-12-30/hottest.html"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "NdUujcLNios"
+    },
+    {
+      "track": "trend",
+      "title": "라스트 판타지 · 시즌 1 전편",
+      "creator": "픽셔라마",
+      "region": "한국",
+      "date": "2026.12.27 17:30 KST",
+      "length": "293분 48초",
+      "tag": "15화 합본 · 누적 6.58만",
+      "source": "https://www.youtube.com/watch?v=ccuKDYZsmwI",
+      "feature": false,
+      "signal": "12/27 공개된 합본 한 편의 YouTube 누적 65,839회. 각 회차의 합산 수치나 15화까지 본 사람 수가 아니다. 4K는 제작자 표기다.",
+      "notes": "15화를 한 파일로 공개한 AI 판타지 시리즈다. 제작자는 CapCut에서 Seedance 2.0과 2.5를 사용했다고 설명한다. 소개란에 도구 홍보가 포함돼 있다.",
+      "study": "두 화 사이에서 앞 화의 마지막 정보와 다음 화의 첫 대사가 같은 내용을 반복하는지 확인해 보자. 주간 연재에 필요한 복습을 몰아보기에서는 얼마나 덜어낼 수 있을까?",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=ccuKDYZsmwI"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "ccuKDYZsmwI"
+    },
+    {
+      "track": "trend",
+      "title": "THE STRANGER FROM TOMORROW · 1화",
+      "creator": "Alisa Studios",
+      "region": "영어권 채널",
+      "date": "2026.10.30 04:17 KST",
+      "length": "7분 28초",
+      "tag": "주간 +18.2만 · 표본 27위",
+      "source": "https://openmicrodrama.com/ai-dramas",
+      "feature": false,
+      "signal": "OpenMicroDrama 12/21~28 YouTube AI 드라마 표본 27위, 약 18.2만 회 증가. 1/1 확인 누적 1,538,364회와 구분한다.",
+      "notes": "현대에서 바이킹 시대로 넘어간 에이드리언이 낯선 여인 아스트리드를 만나는 AI 시리즈. 도구는 미공개. 앞서 소개한 4화가 아니라 이번 주간 표본에 새로 진입한 1화다.",
+      "study": "연도를 묻는 한마디가 주인공에게는 생존 정보이지만 상대에게는 의심할 이유다. 질문한 사람보다 질문을 받은 사람의 표정이 먼저 보이는지 확인해 보자.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=gEW4EITu6fY"
+        ],
+        [
+          "주간 차트",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "gEW4EITu6fY"
+    },
+    {
+      "track": "trend",
+      "title": "아웃 오브 라인 · EP.02 SUDDEN DEATH",
+      "creator": "CLIFF STUDIO",
+      "region": "한국",
+      "date": "2026.11.12 21:00 KST",
+      "length": "7분 53초",
+      "tag": "주간 +11.9만 · 표본 37위",
+      "source": "https://openmicrodrama.com/ai-dramas",
+      "feature": false,
+      "signal": "이전에 다룬 1·4화와 다른 2화. OpenMicroDrama 12/21~28 YouTube AI 표본 37위, 약 11.9만 회 증가. 원본 누적 1,290,910회.",
+      "notes": "캠퍼스에 좀비가 나타나 서로 피하고 싶던 두 사람이 한편이 된다. KIM HARANG·KIM KYURI 크레디트의 오리지널 시리즈로 사람의 집필·연출과 생성 AI를 결합했다. 모델명은 미공개.",
+      "study": "같은 위협을 보고도 여유로운 데미안과 못마땅한 시온을 비교하자. 달리기 속도보다 상대의 말을 끊는 지점과 시선이 머무는 길이에 주목한다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=mf4fRnJKajM"
+        ],
+        [
+          "주간 차트",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "mf4fRnJKajM"
+    },
+    {
+      "track": "trend",
+      "title": "OFFSIDE · EP.13 A Little Too Sweet",
+      "creator": "KIWI AI STUDIO",
+      "region": "한국어 드라마",
+      "date": "2026.12.22 20:00 KST",
+      "length": "9분 05초",
+      "tag": "주간 +11.6만 · 표본 39위",
+      "source": "https://openmicrodrama.com/ai-dramas",
+      "feature": false,
+      "signal": "OpenMicroDrama 12/21~28 YouTube AI 표본 39위, 약 11.6만 회 증가. 원본 누적 133,121회. 공개 후 첫 집계에 포함된 작품이다.",
+      "notes": "어린 시절 이웃이던 도겸과 유진이 성인이 되어 재회하는 오리지널 로맨스. 채널은 직접 창작한 인물과 이야기를 AI로 구현했다고 밝힌다. 세부 모델은 미공개다.",
+      "study": "13화부터 시작해도 두 사람의 과거를 알아챌 수 있는 첫 단서를 찾자. 호칭이나 거리감만으로 충분한지, 회상이나 설명 대사가 필요한지 비교한다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=0RPFzdiyFOY"
+        ],
+        [
+          "주간 차트",
+          "https://openmicrodrama.com/ai-dramas"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "0RPFzdiyFOY"
+    },
+    {
+      "track": "quality",
+      "title": "인성파탄 팀장님은 사실 귀여운 여우? · 7화",
+      "creator": "프로덕션 파이",
+      "region": "한국",
+      "date": "2026.12.31 12:47 KST",
+      "length": "2분 12초",
+      "tag": "연기 연구 · 1화와 7화",
+      "source": "https://www.youtube.com/watch?v=OIs6SHDyLgw",
+      "feature": true,
+      "signal": "12/31 공개 7화와 12/24 공개 1화(1분 47초)의 공식 소개, 제작사 포트폴리오를 대조했다. 변신이 갈등을 만드는 장치라는 점에서 오늘의 연기 연구작으로 골랐다.",
+      "notes": "신입사원이 여우로 둔갑하는 팀장의 비밀을 안 뒤 100일 계약을 맺는다. 7화는 100년 전 한 소녀의 호의와 현재의 재은을 연결한다. 제작사는 인물·공간 시트를 먼저 확정하고 대화 장면의 화면 크기 변화는 줄였다고 밝혔다. 모델 미공개.",
+      "study": "1화에서 정체를 들킨 순간과 7화에서 과거를 떠올리는 순간을 나란히 보자. 상대에게 눈을 돌리기 전의 짧은 멈춤과 손의 움직임을 기록하면, 같은 얼굴을 유지하는 것과 같은 인물로 느끼게 하는 것의 차이가 드러난다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=OIs6SHDyLgw"
+        ],
+        [
+          "1화",
+          "https://www.youtube.com/watch?v=rboxpFQ1wjo"
+        ],
+        [
+          "제작 노트",
+          "https://match.dropshot.io/portfolio/0fAZZ20NbBAXxN2PO076"
+        ],
+        [
+          "회차 가이드",
+          "https://latentmatinee.com/films/my-toxic-boss-is-a-fox/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "OIs6SHDyLgw"
+    },
+    {
+      "track": "quality",
+      "title": "단테의 신곡 · 지옥편",
+      "creator": "makevoid / Francesco Canessa",
+      "region": "일본어·영어판",
+      "date": "2026.12.30 00:32 KST",
+      "length": "90분 15초",
+      "tag": "장편 제작 · 최종 593숏",
+      "source": "https://www.youtube.com/watch?v=RCLezaxDSVw",
+      "feature": true,
+      "signal": "제작자 설명은 1인 연출·3일 미만, 생성 약 2,600클립과 최종 593숏, API·연산비 약 900달러다. 총제작비나 실패율이 아니다. X 게시 12/30 00:29 KST, 영상 길이는 두 판 모두 90분 15초. 4K는 원본 제목 표기다.",
+      "notes": "단테의 지옥편 34곡을 한 편으로 각색했다. 제작자는 타임코드로 피드백하고 Claude Code(Opus 5.6)로 대본·프롬프트·편집을 처리했다고 밝혔다. Nano Banana 3는 이미지, MiniMax H3는 동작과 입 모양, Kling 4.5 Preview는 대규모 전투에 사용했다.",
+      "study": "일본어판과 영어판에서 같은 문장이 끝난 뒤 다음 얼굴로 넘어가기까지 시간을 재자. 입 모양이 달라진 구간과 편집 타이밍이 달라진 구간을 분리하면, 어떤 컷을 다시 만들지 판단하기 쉽다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=RCLezaxDSVw"
+        ],
+        [
+          "영어 더빙",
+          "https://www.youtube.com/watch?v=HpgWuoF1MRk"
+        ],
+        [
+          "X",
+          "https://x.com/makevoid/status/2137934109787713988"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/dantes-divine-comedy-hell/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류. X는 원문을 직접 열지 못했다.",
+      "yt": "RCLezaxDSVw"
+    },
+    {
+      "track": "quality",
+      "title": "DAY 1000 · 홍콩 2035",
+      "creator": "Amy Tam / 3D ROBOT CLUB",
+      "region": "홍콩",
+      "date": "2026.12.25 16:54 KST",
+      "length": "2분 43초",
+      "tag": "가족극 · 메이킹 포함",
+      "source": "https://www.youtube.com/watch?v=ecfl-eQfysE",
+      "feature": false,
+      "signal": "본편 설명과 12/30 공개된 2분 48초 제작기를 대조했다. 실제 홍콩 장소를 미래 배경으로 옮기는 과정과 인물 제작을 함께 살펴볼 수 있다. YouTube 제목은 날짜만 표시되지만 채널과 설명에서 작품명을 확인했다.",
+      "notes": "딸은 자라는데 엄마의 얼굴은 천 일 동안 그대로다. 이 가족극은 늙지 않는다는 설정을 통해 학습된 돌봄도 사랑인지 묻는다. 제작진은 ChatGPT·WAN 3.0·MiniMax를 사용했다.",
+      "study": "탄 달걀, 우산, 생일처럼 작은 일상을 한 가지 골라 첫 등장 때와 비밀을 알고 난 뒤의 의미를 비교하자. 미래를 설명하는 대사 없이도 가족의 시간을 느끼게 할 수 있는지 살핀다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=ecfl-eQfysE"
+        ],
+        [
+          "메이킹",
+          "https://www.youtube.com/watch?v=mwRxxRuEOTY"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/day-1000-hong-kong-2035/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "ecfl-eQfysE"
+    },
+    {
+      "track": "quality",
+      "title": "Kowloon Zero City · Memory",
+      "creator": "Simon Wong / 3D ROBOT CLUB",
+      "region": "홍콩",
+      "date": "2026.12.25 21:54 KST",
+      "length": "6분 24초",
+      "tag": "공간 연구 · 메이킹 포함",
+      "source": "https://www.youtube.com/watch?v=evTx6jVqtDg",
+      "feature": false,
+      "signal": "12/30 공개된 1분 53초 제작기가 장면 수정 전후를 다룬다. 같은 제작팀의 DAY 1000과 달리 가상 도시의 방향감이 핵심인 사례다.",
+      "notes": "시간이 초기화될 때마다 기억이 조금씩 사라지는 구룡성채. 전사와 로봇이 도시와 서로에 대한 기억을 지키려 한다. 제작기는 Midjourney·Seedance·CapCut을 명시한다.",
+      "study": "먼저 제작기에서 평면도와 캐릭터 삼면도를 보고 본편으로 돌아가자. 같은 길을 반대로 볼 때 출입구의 위치가 유지되는지, 기억이 변해도 남아 있는 표식은 무엇인지 비교한다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=evTx6jVqtDg"
+        ],
+        [
+          "수정 전후",
+          "https://www.youtube.com/watch?v=L5ABn9wwBVk"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/kowloon-zero-city/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "evTx6jVqtDg"
+    },
+    {
+      "track": "quality",
+      "title": "The Year That Wore My Face",
+      "creator": "Lindo Habie / Stoic Studios AI",
+      "region": "지역 미확인",
+      "date": "2026.12.31 07:59 KST",
+      "length": "1분 31초",
+      "tag": "새해 단편 · 91초",
+      "source": "https://www.youtube.com/watch?v=A95F_W1WMbA",
+      "feature": false,
+      "signal": "원작자 소개와 Latent Matinee의 연말 단편 기록을 대조했다. 제작 파트너십이 있는 작품으로, 독립적인 흥행 근거가 아니라 움직임 연구용이다.",
+      "notes": "묵은해가 무용수의 몸을 빌리고, 가면 다섯 개를 모두 벗어야 비로소 놓아준다는 초자연적 설정이다. 제작진은 Higgsfield 파트너십 첫 작품이라고 공개했다. 개별 모델은 미공개다.",
+      "study": "가면이 바뀌는 지점마다 어깨 높이·발의 방향·호흡을 기록하자. 얼굴이 가려져도 몸만으로 감정의 단계가 읽히는지 비교하는 91초짜리 연습이다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=A95F_W1WMbA"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/the-year-that-wore-my-face/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "A95F_W1WMbA"
+    },
+    {
+      "track": "quality",
+      "title": "MELANGE · 여섯 권을 21분으로",
+      "creator": "Buxor",
+      "region": "해외",
+      "date": "제작기 2026.12.27 00:32 KST",
+      "length": "21분",
+      "tag": "정지화로 만든 장편 요약",
+      "source": "https://melange.mov/study",
+      "feature": false,
+      "signal": "제작자 기록 기준 그림 1,028장, 모델 이용 단가 또는 사용량을 바탕으로 집계한 비용 901달러. 단테의 API·연산비와 범위가 달라 분당 비용으로 순위를 매기지 않았다. 날짜는 본편 최초 공개일이 아니라 제작기 게시 시각이다.",
+      "notes": "프랭크 허버트의 듄 소설 6권을 압축한 비공식 비영리 팬 연구작. 제작자는 여러 영상 모델을 시험한 뒤 테스트 클립 40개는 하나도 쓰지 않고 생성한 그림에 카메라 움직임과 코드를 적용했다고 밝혔다.",
+      "study": "공식 연구 페이지에서 같은 장면의 영상 실험과 최종 그림을 비교하자. 인물의 비율과 구도가 다음 컷에서 이어지지 않을 때, 피사체 대신 카메라만 움직이는 방법이 더 적합한지 판단해 볼 수 있다.",
+      "links": [
+        [
+          "공식 상영관",
+          "https://melange.mov/watch"
+        ],
+        [
+          "제작 데이터",
+          "https://melange.mov/study"
+        ],
+        [
+          "X 제작기",
+          "https://x.com/buxors/status/2136847669649904105"
+        ],
+        [
+          "과정 분석",
+          "https://karasukami.com/en/news/buxors-dune-melange-21min-animated-film-901-dollars/"
+        ]
+      ],
+      "access": "제작 사이트가 무료·광고 없음으로 명시해 비용 감점은 0. 상영관과 연구 페이지를 확인했으며 X 직접 접근, 본편 재생·화질은 미확인."
+    },
+    {
+      "track": "quality",
+      "title": "LIVIA · 박물관에서 깨어난 조각상",
+      "creator": "Julia Mariasova / Shortlisted Productions",
+      "region": "해외",
+      "date": "2026.08.31 05:45 KST",
+      "length": "3분 03초",
+      "tag": "아카이브 · 시선과 소품",
+      "source": "https://www.youtube.com/watch?v=O9N7QwqI05g",
+      "feature": false,
+      "signal": "본편 설명과 12월 공개된 감독의 제작 회고를 연결했다. 오해를 설명하는 여러 대사를 한 가지 물건으로 대체하는 구성에 주목했다.",
+      "notes": "로마 조각상이 방문객을 오래전 연인이라 믿는다. 그 확신을 시험할 물건은 팔찌 하나다. 제작진은 GPT Image 2·Midjourney·Nano Banana로 이미지를, Seedance 2·2.5와 Flux 3로 동작을 만들었다고 설명한다.",
+      "study": "상대의 얼굴과 팔찌 사이에서 시선이 이동할 때마다 누구의 믿음이 흔들리는지 적어 보자. 같은 시선 이동도 관객이 팔찌를 먼저 알았는지에 따라 다르게 읽힌다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=O9N7QwqI05g"
+        ],
+        [
+          "감독 회고",
+          "https://www.youtube.com/watch?v=u-ukNjsiT8U"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/livia-julia-mariasova/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "O9N7QwqI05g"
+    },
+    {
+      "track": "quality",
+      "title": "手描き · TEGAKI",
+      "creator": "秋山翔 / Json Cunanan",
+      "region": "일본어 애니메이션",
+      "date": "2026.09.18 19:23 KST",
+      "length": "10분 35초",
+      "tag": "아카이브 · 콘티와 호흡",
+      "source": "https://www.youtube.com/watch?v=6UbN9qtKDxc",
+      "feature": false,
+      "signal": "감독은 콘티를 생략하면 작업은 빨라졌지만 리듬이 악화됐다고 회고한다. 기술을 둘러싼 친구 사이의 신뢰와 제작 방식이 맞물리는 오리지널 심리극이다.",
+      "notes": "AI를 거부해 온 애니메이터가 생방송에서 AI 사용을 의심받는다. 원작자의 설명에 따르면 ChatGPT·Codex로 구성 실험을 하고 손으로 그린 콘티에 시간을 붙여 생성 영상의 기준으로 삼았다. Higgsfield 사용.",
+      "study": "감독 해설에서 먼저 애니매틱을 확인하자. 장면마다 사건이 끝나는 시점과 인물이 감정을 받아들이는 시점을 따로 표시하면, 사건 하나를 생성 클립 하나로 처리할 때 빠지는 여백을 찾을 수 있다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=6UbN9qtKDxc"
+        ],
+        [
+          "감독 해설",
+          "https://akiyamasho.com/blog/tegaki-director-commentary/"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/tegaki/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "6UbN9qtKDxc"
+    },
+    {
+      "track": "quality",
+      "title": "THE MESSENGER · 2030년에서 온 경고",
+      "creator": "박동화 / HSAD",
+      "region": "한국",
+      "date": "2026.05.19 10:40 KST",
+      "length": "8분 05초",
+      "tag": "아카이브 · 목소리 연출",
+      "source": "https://www.youtube.com/watch?v=An1z11X9ky0",
+      "feature": false,
+      "signal": "HSAD 공식 인터뷰는 주인공이 8분에 걸쳐 감정의 강도를 높일 수 있는 목소리를 찾는 문제를 다룬다. 모델 교체와 연기 일관성을 별개로 검토할 자료다.",
+      "notes": "발표를 하루 앞둔 과학자에게 미래에서 경고가 도착한다. 박동화 감독은 Veo 3.1·Kling AI·Seedance 1.5 등 새 모델을 접할 때마다 오프닝을 다시 만들었다고 밝혔다.",
+      "study": "경고를 듣기 전과 들은 직후, 결정을 내릴 때의 대사 한 줄씩을 고른다. 대사 속도보다 첫 음절을 꺼내기 전의 침묵을 재면 불안이 커지는 과정을 더 구체적으로 비교할 수 있다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=An1z11X9ky0"
+        ],
+        [
+          "한국어 감독 인터뷰",
+          "https://hsad.tistory.com/3745"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/the-messenger-donghwa-park/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "An1z11X9ky0"
+    },
+    {
+      "track": "quality",
+      "title": "Al!CE · 영화를 만드는 앨리스",
+      "creator": "Miguel Ivanov / mimagie studio",
+      "region": "해외",
+      "date": "2026.09.17 04:29 KST",
+      "length": "5분 34초",
+      "tag": "아카이브 · 제작 자료 공개",
+      "source": "https://www.youtube.com/watch?v=0roLhwFgAhw",
+      "feature": false,
+      "signal": "제작사가 대본·트리트먼트·프롬프트·참조 이미지의 연결 관계를 공개했다. 같은 인물의 역방향 컷을 설계할 때, 완성 영상만 보는 것보다 비교할 근거가 많다.",
+      "notes": "공모전용 AI 영화를 만들던 앨리스의 현실과 이상한 나라가 뒤섞인다. 원작 삽화의 포즈를 참고하고, 얼굴·의상·공간을 조합한 정지 이미지를 Photoshop에서 보정한 뒤 Seedance에 넘긴 제작 사례다.",
+      "study": "제작 자료에서 한 신을 골라 대본, 연출 의도, 참조 이미지, 완성 컷 순으로 따라가자. 정면과 역방향 구도에서 조명 방향을 맞추는 데 어떤 참조가 실제로 필요한지 표시한다.",
+      "links": [
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=0roLhwFgAhw"
+        ],
+        [
+          "제작 아카이브",
+          "https://www.mimagie.com/rnd/ALICE/EN/#production"
+        ],
+        [
+          "작품 해설",
+          "https://latentmatinee.com/films/al-ice-mimagie/"
+        ]
+      ],
+      "access": "원본 YouTube 페이지에서 제목·채널·길이와 플레이어 응답(OK)을 확인했다. 실제 재생·최대 화질·다른 회차의 잠금 여부는 미검증으로 보정 보류.",
+      "yt": "0roLhwFgAhw"
+    }
+  ],
+  "cover_manifest": [
+    {
+      "id": 1,
+      "image_source": "https://i.ytimg.com/vi/8oxekrSRzWc/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/01-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12992,
+          "gitsha": "0adfaa8f6b8cdf0b90f3b8dd156e650dceefcbf5"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/01-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 42126,
+          "gitsha": "6fa63301cb7ad30a1e76c31d47b1fa65222d7089"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image_source": "https://i.ytimg.com/vi/HkTPwAtEvs0/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/02-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 17442,
+          "gitsha": "6a29c05689a78ce94b61d8d80dbf3e6fba983ef4"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/02-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 56218,
+          "gitsha": "980388b50321e7386b4db98f3545b940050c796d"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image_source": "https://i.ytimg.com/vi/tKXetphAjuk/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/03-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 7894,
+          "gitsha": "61976b966d0bdb8068a38c1be6157e032c200261"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/03-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 23680,
+          "gitsha": "559460f3d2761fb72c28cb9dc12bc5a96e588ae2"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 5,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 6,
+      "image_source": "https://i.ytimg.com/vi/NdUujcLNios/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/06-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 18370,
+          "gitsha": "ffa126f65c76e3394750004cbe65b62ba77fff10"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/06-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 51244,
+          "gitsha": "7e93bedc4c58b71cc86a6e5d39bfdb2c55d998fe"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image_source": "https://i.ytimg.com/vi/ccuKDYZsmwI/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/07-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 18964,
+          "gitsha": "5a97a79f43373f7bcb4f57f9a897160644b0011a"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/07-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 56308,
+          "gitsha": "a4963852d45ca673d022d24f9d9a193540cfc1de"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image_source": "https://i.ytimg.com/vi/gEW4EITu6fY/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/08-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 27880,
+          "gitsha": "0a5b9e3b6b5db9720553a64a1627e61bf4ee44e0"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/08-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 92206,
+          "gitsha": "8365a34524abcecc5d6cc150899d7058d1d20ed4"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image_source": "https://i.ytimg.com/vi/mf4fRnJKajM/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/09-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12146,
+          "gitsha": "ef3796523b8b20cc1fceec2f9b144a18879aa0bb"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/09-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 33458,
+          "gitsha": "dcd8d407cf036222ba1fb7230424eada8136f883"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "image_source": "https://i.ytimg.com/vi/0RPFzdiyFOY/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/10-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 6894,
+          "gitsha": "4d5fbc3406575bb9328fc4e5d33ffe1f1730b924"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/10-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 21420,
+          "gitsha": "b5c9fe9397e5f90cea99af4c0213d8a5711e8440"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "image_source": "https://i.ytimg.com/vi/OIs6SHDyLgw/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/11-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12322,
+          "gitsha": "59fb88b8c0bf13898f6573b930d3200debc6db46"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/11-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 41276,
+          "gitsha": "f59c49a46dfa1af1b3e8880f2f27b85bd650f05d"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image_source": "https://i.ytimg.com/vi/RCLezaxDSVw/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/12-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 28490,
+          "gitsha": "1938f9f9fac82115178c916c164c644283211afa"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/12-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 98294,
+          "gitsha": "a283a127914928c2f91f2cbff72b2bc4c7d6a04c"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "image_source": "https://i.ytimg.com/vi/ecfl-eQfysE/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/13-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 25842,
+          "gitsha": "175850efe8e76a3ad249a9d36c517b970dd53646"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/13-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 77262,
+          "gitsha": "a425965cce80fb619cc907c93ac248c3345a3974"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "image_source": "https://i.ytimg.com/vi/evTx6jVqtDg/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/14-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 37632,
+          "gitsha": "21345ed5770365067c2aa18220fce7b13562339a"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/14-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 114470,
+          "gitsha": "5abec81f4691b54022b0411e451db4dd0d92a1aa"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "image_source": "https://i.ytimg.com/vi/A95F_W1WMbA/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/15-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12374,
+          "gitsha": "116b9628dd8a713a05d30eb2afc990d19893d146"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/15-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 52378,
+          "gitsha": "01afadfdd069799a68db8bff2d554f4d153fbe20"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "reason": "정확한 공개 작품 이미지 미확보"
+    },
+    {
+      "id": 17,
+      "image_source": "https://i.ytimg.com/vi/O9N7QwqI05g/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/17-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 26398,
+          "gitsha": "6213650f12cd5cb9ec240ca2337f92b330dbcf61"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/17-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 90802,
+          "gitsha": "25d5cd63e4abb20e72840715f502357fe223cbfd"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "image_source": "https://i.ytimg.com/vi/6UbN9qtKDxc/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/18-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 18150,
+          "gitsha": "7736348224c261a5a999512b047e1f67a9d47d86"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/18-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 71238,
+          "gitsha": "d79b1b1ea7dee7874c8dba20d22e756813084bb2"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "image_source": "https://i.ytimg.com/vi/An1z11X9ky0/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/19-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 16942,
+          "gitsha": "0290e2db92feeb9e2586eaed9c37dc122f66af38"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/19-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 53562,
+          "gitsha": "bf688eb11d4dec3b54e681f2325fedd2318ef185"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "image_source": "https://i.ytimg.com/vi/0roLhwFgAhw/maxresdefault.jpg",
+      "files": [
+        {
+          "path": "assets/video-covers/2027-01-01/20-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 16120,
+          "gitsha": "6481dfa4bc237299ee4cb6c1b98e0631a0e032a5"
+        },
+        {
+          "path": "assets/video-covers/2027-01-01/20-1120.webp",
+          "width": 1120,
+          "height": 630,
+          "bytes": 57092,
+          "gitsha": "a9338a4fcacc4cc12a096e9f48f68633b6fc42e3"
+        }
+      ]
+    }
+  ]
+}
